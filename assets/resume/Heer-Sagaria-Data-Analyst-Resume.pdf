@@ -522,7 +522,7 @@ endstream
 endobj
 32 0 obj
 <<
-/Length 9273
+/Length 9157
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -684,14 +684,14 @@ q
 1 0 0 1 46 456.4898 cm
 q
 .066667 .066667 .066667 rg
-BT 1 0 0 1 9 2.3 Tm -7 0 Td /F2+0 8.1 Tf 10.4 TL (- Cleaned and explored Superstore sales data; used SQL queries to examine sales and profit by product and region.) Tj T* 7 0 Td ET
+BT 1 0 0 1 9 2.3 Tm -7 0 Td /F2+0 8.1 Tf 10.4 TL (- Cleaned store sales records and found which products and regions brought in sales and profit.) Tj T* 7 0 Td ET
 Q
 Q
 q
 1 0 0 1 46 445.0898 cm
 q
 .066667 .066667 .066667 rg
-BT 1 0 0 1 9 2.3 Tm -7 0 Td /F2+0 8.1 Tf 10.4 TL (- Built an interactive Power BI dashboard with sales, profit, order, and customer KPIs, category and regional charts, and filters.) Tj T* 7 0 Td ET
+BT 1 0 0 1 9 2.3 Tm -7 0 Td /F2+0 8.1 Tf 10.4 TL (- Built an interactive dashboard to compare sales, profit, orders, and customers by product and region.) Tj T* 7 0 Td ET
 Q
 Q
 q
@@ -728,14 +728,14 @@ q
 1 0 0 1 46 401.8898 cm
 q
 .066667 .066667 .066667 rg
-BT 1 0 0 1 9 12.7 Tm -7 0 Td /F2+0 8.1 Tf 10.4 TL (- Preprocessed telecom features and compared Logistic Regression with Random Forest using classification metrics, confusion matrices,) Tj T* 7 0 Td (and ROC-AUC.) Tj T* ET
+BT 1 0 0 1 9 12.7 Tm -7 0 Td /F2+0 8.1 Tf 10.4 TL (- Compared Logistic Regression and Random Forest to see which better spots customers who may leave.) Tj T* 7 0 Td (The comparison used past phone-company records.) Tj T* ET
 Q
 Q
 q
 1 0 0 1 46 380.0898 cm
 q
 .066667 .066667 .066667 rg
-BT 1 0 0 1 9 12.7 Tm -7 0 Td /F2+0 8.1 Tf 10.4 TL (- Random Forest led in accuracy and precision; Logistic Regression led in recall, F1-score, and ROC-AUC and was selected for the) Tj T* 7 0 Td (retention objective.) Tj T* ET
+BT 1 0 0 1 9 12.7 Tm -7 0 Td /F2+0 8.1 Tf 10.4 TL (- Random Forest was right more often overall; Logistic Regression found more actual leavers.) Tj T* 7 0 Td (I chose it because finding leavers was the project's main goal.) Tj T* ET
 Q
 Q
 q
@@ -772,14 +772,14 @@ q
 1 0 0 1 46 347.2898 cm
 q
 .066667 .066667 .066667 rg
-BT 1 0 0 1 9 2.3 Tm -7 0 Td /F2+0 8.1 Tf 10.4 TL (- Cleaned and explored historical housing data, engineered features, and investigated feature relationships.) Tj T* 7 0 Td ET
+BT 1 0 0 1 9 2.3 Tm -7 0 Td /F2+0 8.1 Tf 10.4 TL (- Explored past home sales to see which property details relate to prices.) Tj T* 7 0 Td ET
 Q
 Q
 q
 1 0 0 1 46 335.8898 cm
 q
 .066667 .066667 .066667 rg
-BT 1 0 0 1 9 2.3 Tm -7 0 Td /F2+0 8.1 Tf 10.4 TL (- Built and evaluated a Scikit-learn Linear Regression workflow to estimate property prices; no unverified performance score is claimed.) Tj T* 7 0 Td ET
+BT 1 0 0 1 9 2.3 Tm -7 0 Td /F2+0 8.1 Tf 10.4 TL (- Built a model to estimate home prices. No verified score shows how close its estimates are.) Tj T* 7 0 Td ET
 Q
 Q
 q
@@ -816,14 +816,14 @@ q
 1 0 0 1 46 292.6898 cm
 q
 .066667 .066667 .066667 rg
-BT 1 0 0 1 9 12.7 Tm -7 0 Td /F2+0 8.1 Tf 10.4 TL (- Developing a Flask prototype with profile-based styling suggestions and optional image-based skin-tone and approximate face-shape) Tj T* 7 0 Td (analysis.) Tj T* ET
+BT 1 0 0 1 9 12.7 Tm -7 0 Td /F2+0 8.1 Tf 10.4 TL (- Building a fashion app that suggests styles based on a user's preferences.) Tj T* 7 0 Td (Optional photos provide rough skin-tone and face-shape suggestions.) Tj T* ET
 Q
 Q
 q
 1 0 0 1 46 281.2898 cm
 q
 .066667 .066667 .066667 rg
-BT 1 0 0 1 9 2.3 Tm -7 0 Td /F2+0 8.1 Tf 10.4 TL (- Recommendation models use generated labels and have not been validated against real-user outcomes.) Tj T* 7 0 Td ET
+BT 1 0 0 1 9 2.3 Tm -7 0 Td /F2+0 8.1 Tf 10.4 TL (- The app is in progress; suggestions use generated examples and aren't tested with real users.) Tj T* 7 0 Td ET
 Q
 Q
 q
@@ -1390,7 +1390,7 @@ endobj
 endobj
 48 0 obj
 <<
-/Length 9157
+/Length 9148
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -1431,7 +1431,7 @@ Q
 q
 1 0 0 1 46 669.6898 cm
 q
-BT 1 0 0 1 0 13.7 Tm 11.2 TL .066667 .066667 .066667 rg /F2+0 8.7 Tf 11.2 TL (Final-year B.Tech Computer Science & Engineering student at Parul University, building practical skills in Python, SQL, data) Tj T* (analytics, and machine learning through academic and project work. Seeking an entry-level opportunity to learn and contribute.) Tj T* ET
+BT 1 0 0 1 0 13.7 Tm 11.2 TL .066667 .066667 .066667 rg /F2+0 8.7 Tf 11.2 TL (Final-year Computer Science and Engineering student at Parul University with project work in Python, SQL, and data analysis.) Tj T* (Seeking an entry-level role to contribute to data-focused work while developing practical skills in machine learning.) Tj T* ET
 Q
 Q
 q
@@ -1781,22 +1781,22 @@ xref
 0000006245 00000 n 
 0000006542 00000 n 
 0000006728 00000 n 
-0000016054 00000 n 
-0000016126 00000 n 
-0000016234 00000 n 
-0000017325 00000 n 
-0000017568 00000 n 
-0000056018 00000 n 
-0000056764 00000 n 
-0000057898 00000 n 
-0000058153 00000 n 
-0000088532 00000 n 
-0000089284 00000 n 
-0000090382 00000 n 
-0000090639 00000 n 
-0000116982 00000 n 
-0000117735 00000 n 
-0000118107 00000 n 
+0000015938 00000 n 
+0000016010 00000 n 
+0000016118 00000 n 
+0000017209 00000 n 
+0000017452 00000 n 
+0000055902 00000 n 
+0000056648 00000 n 
+0000057782 00000 n 
+0000058037 00000 n 
+0000088416 00000 n 
+0000089168 00000 n 
+0000090266 00000 n 
+0000090523 00000 n 
+0000116866 00000 n 
+0000117619 00000 n 
+0000117991 00000 n 
 trailer
 <<
 /Size 49
@@ -1805,5 +1805,5 @@ trailer
 /ID [ (\001M\006\300\012\345\340y\002Ni\074\033\213\227h) (\001M\006\300\012\345\340y\002Ni\074\033\213\227h) ]
 >>
 startxref
-127317
+127192
 %%EOF

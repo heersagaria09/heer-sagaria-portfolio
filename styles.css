@@ -3123,6 +3123,22 @@ body.motion-ready .skill-card[data-reveal].is-visible:hover {
   font-weight: 800;
 }
 
+.education-path-marker-current::after {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #2563eb;
+  box-shadow: 0 0 0 4px rgb(37 99 235 / 14%);
+  content: "";
+}
+
+.education-path-marker-completed {
+  border-color: #bbf7d0;
+  background: #f0fdf4;
+  color: #15803d;
+  font-size: 15px;
+}
+
 .education-path-step {
   display: grid;
   gap: 4px;
@@ -3130,10 +3146,29 @@ body.motion-ready .skill-card[data-reveal].is-visible:hover {
 }
 
 .education-path-stage {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
   color: var(--muted);
   font-size: 8px;
   font-weight: 750;
   letter-spacing: .1em;
+}
+
+.education-path-status {
+  padding: 2px 6px;
+  border-radius: 99px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 7px;
+  font-weight: 800;
+  letter-spacing: .05em;
+}
+
+.education-path-status-completed {
+  background: #f0fdf4;
+  color: #15803d;
 }
 
 .education-path-step > strong {
@@ -3142,6 +3177,7 @@ body.motion-ready .skill-card[data-reveal].is-visible:hover {
 }
 
 .education-path-step h3 {
+  max-width: none;
   margin: 2px 0 0;
   font-size: 15px;
 }
