@@ -225,14 +225,14 @@
           <div class="project-grid">
             <article class="project-card project-retail">
               <div class="project-cover cover-dashboard">
-                <img src="assets/images/retailpulse-dashboard.png" alt="Screenshot of the RetailPulse Power BI dashboard with sales, profit and regional charts" loading="lazy">
+                <img src="assets/images/retailpulse-dashboard.png" alt="Store sales dashboard comparing sales and profit by product and region" loading="lazy">
                 <span class="cover-label">01 / BUSINESS INTELLIGENCE</span>
               </div>
               <div class="project-content">
                 <div class="project-meta"><span>BUSINESS INTELLIGENCE</span></div>
                 <h3>RetailPulse</h3>
-                <p class="project-subtitle">Business Sales Intelligence Dashboard</p>
-                <p class="project-summary">Analyzed Superstore sales and profit across products, customers, and regions with Python, MySQL, and Power BI.</p>
+                <p class="project-subtitle">Interactive sales and profit dashboard</p>
+                <p class="project-summary">An interactive dashboard that makes it easier to see what sells, where sales come from, and which products and regions bring in profit.</p>
                 <ul class="tag-list" aria-label="Technologies">
                   <li>Python</li><li>Pandas</li><li>NumPy</li><li>MySQL</li><li>Power BI</li>
                 </ul>
@@ -240,9 +240,9 @@
                   <summary>Explore case study <span aria-hidden="true">＋</span></summary>
                   <div class="case-study-body">
                     <h4>The question</h4>
-                    <p>How can sales, profit, product, and regional patterns be made easier to explore?</p>
-                    <h4>Completed work</h4>
-                    <p>Cleaned and explored Superstore sales data, wrote SQL business queries, and built a Power BI dashboard with sales, profit, order, and customer KPIs; category and regional charts; and interactive filters.</p>
+                    <p>Which products and regions bring in the most sales and profit?</p>
+                    <h4>What I built</h4>
+                    <p>I cleaned store sales records, looked for useful patterns, and used database queries to answer business questions. Then I built an interactive dashboard showing sales, profit, orders, and customers, with filters to compare products and regions.</p>
                     <figure class="evidence-figure">
                       <img src="assets/images/retailpulse-dashboard.png" alt="Actual RetailPulse dashboard screenshot from the project repository" loading="lazy">
                       <figcaption>Dashboard screenshot from the completed RetailPulse project repository.</figcaption>
@@ -258,14 +258,14 @@
 
             <article class="project-card project-churn">
               <div class="project-cover cover-churn">
-                <img src="assets/images/churn-roc-plot.png" alt="Actual ROC curve comparison for Logistic Regression and Random Forest from ChurnGuard" loading="lazy">
+                <img src="assets/images/churn-roc-plot.png" alt="ChurnGuard chart comparing two ways to identify customers who may leave" loading="lazy">
                 <span class="cover-label">02 / PREDICTIVE ANALYTICS</span>
               </div>
               <div class="project-content">
                 <div class="project-meta"><span>MACHINE LEARNING</span><span>CLASSIFICATION</span></div>
                 <h3>ChurnGuard</h3>
-                <p class="project-subtitle">Customer Churn Prediction System</p>
-                <p class="project-summary">A telecom churn analysis comparing Logistic Regression and Random Forest with a retention-focused model choice.</p>
+                <p class="project-subtitle">Finding customers who may leave</p>
+                <p class="project-summary">Uses past phone-company records to spot customers who might leave and compare two ways of finding them.</p>
                 <ul class="tag-list" aria-label="Technologies">
                   <li>Python</li><li>Pandas</li><li>NumPy</li><li>Matplotlib</li><li>Seaborn</li><li>Scikit-learn</li>
                 </ul>
@@ -273,29 +273,30 @@
                   <summary>Explore case study <span aria-hidden="true">＋</span></summary>
                   <div class="case-study-body">
                     <h4>The question</h4>
-                    <p>Which customer patterns relate to churn, and which classifier better fits a retention-focused objective?</p>
-                    <h4>Approach</h4>
-                    <p>Cleaned and explored telecom data, prepared numeric and categorical features with a preprocessing pipeline, and compared Logistic Regression with Random Forest using classification metrics, confusion matrices, and ROC-AUC.</p>
-                    <p>The notebook reports higher observed churn for month-to-month contracts (42.71%) than for two-year contracts (2.85%). Its suggested response is to consider targeted retention offers for month-to-month customers; this is an exploratory recommendation, not evidence that an intervention will cause churn to fall.</p>
-                    <p>Random Forest feature importance ranked TotalCharges, tenure, and MonthlyCharges among the leading features. Importance indicates predictive contribution, not causation.</p>
+                    <p>Can past customer records help identify people who may be thinking about leaving?</p>
+                    <h4>What I did</h4>
+                    <p>I prepared the customer records and compared two prediction methods: Logistic Regression and Random Forest. I checked how often their predictions were right and how well they found customers who had actually left.</p>
+                    <p>In this dataset, about 43 out of every 100 month-to-month customers had left, compared with about 3 out of every 100 customers on two-year plans. This is a pattern in these records; it does not prove that the contract type caused customers to leave. One idea to explore is offering support to month-to-month customers, but this project did not test whether that would work.</p>
+                    <p>The model paid most attention to total charges, time with the company, and monthly charges. These details can help guide further questions, but they do not prove what caused a customer to leave.</p>
                     <div class="metric-table-wrap">
                       <table class="metric-table">
-                        <caption>Reported test-set comparison in the project README</caption>
-                        <thead><tr><th scope="col">Metric</th><th scope="col">Logistic regression</th><th scope="col">Random forest</th></tr></thead>
+                        <caption>How the two methods performed on the project’s test data</caption>
+                        <thead><tr><th scope="col">What the score describes</th><th scope="col">Logistic regression</th><th scope="col">Random forest</th></tr></thead>
                         <tbody>
-                          <tr><th scope="row">Accuracy</th><td>73.81%</td><td>76.58%</td></tr>
-                          <tr><th scope="row">Precision</th><td>50.43%</td><td>55.21%</td></tr>
-                          <tr><th scope="row">Recall</th><td>78.34%</td><td>62.30%</td></tr>
-                          <tr><th scope="row">F1-score</th><td>61.36%</td><td>58.54%</td></tr>
-                          <tr><th scope="row">ROC-AUC</th><td>0.8413</td><td>0.8218</td></tr>
+                          <tr><th scope="row">Overall right (accuracy)</th><td>73.81%</td><td>76.58%</td></tr>
+                          <tr><th scope="row">Correct likely-leaver flags (precision)</th><td>50.43%</td><td>55.21%</td></tr>
+                          <tr><th scope="row">Actual leavers found (recall)</th><td>78.34%</td><td>62.30%</td></tr>
+                          <tr><th scope="row">Balance of the two scores (F1-score)</th><td>61.36%</td><td>58.54%</td></tr>
+                          <tr><th scope="row">Ranking likely leavers (ROC-AUC)</th><td>0.8413</td><td>0.8218</td></tr>
                         </tbody>
                       </table>
                     </div>
+                    <p class="case-note">Accuracy is how often a prediction was right overall. Precision asks whether a person flagged as likely to leave really left; recall counts how many actual leavers were found. F1 balances those scores, while ROC-AUC shows how well the method ranks higher-risk and lower-risk customers.</p>
                     <h4>Why Logistic Regression?</h4>
-                    <p>Random Forest had higher accuracy and precision, while Logistic Regression had higher recall, F1-score, and ROC-AUC. It was selected for the project’s retention goal because higher recall can help identify a larger share of actual churners—not because it is universally the best model.</p>
+                    <p>Random Forest was right more often overall and more often when it flagged someone as likely to leave. Logistic Regression found more of the customers who actually left and scored higher on the project’s other comparison measures. Since the goal was to find more people who might need support, I chose Logistic Regression. It is a better fit for this goal, not necessarily for every situation.</p>
                     <figure class="evidence-figure">
-                      <img src="assets/images/churn-roc-plot.png" alt="ROC curve comparing the two ChurnGuard classification models" loading="lazy">
-                      <figcaption>ROC curve cropped from the actual notebook screenshot in the project repository.</figcaption>
+                      <img src="assets/images/churn-roc-plot.png" alt="Chart comparing how well ChurnGuard’s two methods identified customers who left" loading="lazy">
+                      <figcaption>Chart comparing the two methods on the project’s test data.</figcaption>
                     </figure>
                   </div>
                 </details>
@@ -324,8 +325,8 @@
               <div class="project-content">
                 <div class="project-meta"><span>MACHINE LEARNING</span><span>REGRESSION</span></div>
                 <h3>House Price Prediction</h3>
-                <p class="project-subtitle">A practical regression workflow</p>
-                <p class="project-summary">Using historical housing data to explore property features and estimate prices with a Linear Regression model.</p>
+                <p class="project-subtitle">Estimating home prices from property details</p>
+                <p class="project-summary">Looks at past home sales to see which property details relate to price, then estimates the price of another home.</p>
                 <ul class="tag-list" aria-label="Technologies">
                   <li>Python</li><li>Pandas</li><li>NumPy</li><li>Matplotlib</li><li>Scikit-learn</li>
                 </ul>
@@ -333,12 +334,12 @@
                   <summary>Explore case study <span aria-hidden="true">＋</span></summary>
                   <div class="case-study-body">
                     <h4>The question</h4>
-                    <p>How can property features such as area and number of rooms be used to estimate a home’s price?</p>
-                    <h4>Approach</h4>
-                    <p>Clean and explore historical housing data, engineer features, investigate feature relationships, and build and evaluate a Linear Regression workflow with Scikit-learn.</p>
-                    <h4>Evaluation</h4>
-                    <p>The project uses a regression-based approach. No evaluation score is presented because a verified result is not available in the project materials.</p>
-                    <p class="case-note">The illustration above is a conceptual workflow graphic, not a screenshot or a plot of project results.</p>
+                    <p>Can details like a home’s size and number of rooms help estimate its price?</p>
+                    <h4>What I did</h4>
+                    <p>I cleaned records of past home sales, explored how property details relate to prices, and built a model that estimates a price from those details.</p>
+                    <h4>About the estimate</h4>
+                    <p>I used a common method to estimate home prices. I don’t have a verified score showing how close the estimates are, so I won’t claim an accuracy level.</p>
+                    <p class="case-note">The illustration above explains the idea; it is not a screenshot or a result from the project.</p>
                   </div>
                 </details>
                 <div class="project-links">
@@ -349,14 +350,14 @@
 
             <article class="project-card project-style">
               <div class="project-cover cover-style">
-                <img src="assets/images/styleai-output.png" alt="Actual StyleAI styling recommendation output screenshot from the project repository" loading="lazy">
+                <img src="assets/images/styleai-output.png" alt="Screenshot of StyleAI showing fashion suggestions" loading="lazy">
                 <span class="cover-label">04 / COMPUTER VISION</span>
               </div>
               <div class="project-content">
                 <div class="project-meta"><span>ARTIFICIAL INTELLIGENCE</span><span>IN DEVELOPMENT</span></div>
                 <h3>StyleAI</h3>
-                <p class="project-subtitle">AI-powered fashion recommendation system</p>
-                <p class="project-summary">A Flask application combining profile-based styling suggestions with optional image-based skin-tone and approximate face-shape analysis.</p>
+                <p class="project-subtitle">Personalized fashion suggestions</p>
+                <p class="project-summary">A fashion app prototype that suggests styles based on a person’s preferences, with optional photo-based skin-tone and approximate face-shape suggestions.</p>
                 <ul class="tag-list" aria-label="Technologies">
                   <li>Python</li><li>Flask</li><li>OpenCV</li><li>MediaPipe</li><li>Scikit-learn</li>
                 </ul>
@@ -364,11 +365,11 @@
                   <summary>Explore case study <span aria-hidden="true">＋</span></summary>
                   <div class="case-study-body">
                     <h4>What it does</h4>
-                    <p>Users can select profile preferences for generated styling recommendations. An optional image flow uses OpenCV and MediaPipe to estimate skin tone and approximate face shape for photo-only suggestions.</p>
-                    <h4>Model &amp; limitations</h4>
-                    <p>The recommendation prototype uses Scikit-learn models trained on generated labels. Those suggestions have not been validated against real user outcomes. Face-shape estimation is approximate, can be affected by head angle, and should be manually checked.</p>
+                    <p>Users choose their style preferences to receive suggestions. If they want, they can also provide a photo for rough skin-tone and face-shape suggestions.</p>
+                    <h4>What to know</h4>
+                    <p>This app is still being developed. Its suggestion model learned from generated examples and hasn’t been tested with real users. Photo-based face-shape suggestions are approximate, can be affected by head angle, and should be checked by the user.</p>
                     <figure class="evidence-figure">
-                      <img src="assets/images/styleai-output.png" alt="Actual StyleAI recommendation screen from the project repository" loading="lazy">
+                      <img src="assets/images/styleai-output.png" alt="StyleAI screen displaying suggested styles" loading="lazy">
                       <figcaption>Recommendation screenshot from the StyleAI repository.</figcaption>
                     </figure>
                   </div>
@@ -379,7 +380,7 @@
               </div>
             </article>
           </div>
-          <p class="project-footnote">Project descriptions and screenshots are based on the linked repositories and resume. Metrics are shown only where the project README reports them.</p>
+          <p class="project-footnote">Project details and images come from the linked repositories. Results are included only when the project materials report them.</p>
         </div>
       </section>
 
