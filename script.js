@@ -35,8 +35,38 @@ if (menuButton && navigation) {
 const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 const finePointer = window.matchMedia("(pointer: fine)").matches;
 const revealTargets = document.querySelectorAll(
-  ".hero-copy, .hero-art, .section-heading-row, .about-copy, .about-profile-card, .skill-card, .project-card, .education-card, .certification-panel, .contact-details"
+  ".hero-copy, .hero-art, .section-heading-row, .about-copy > p, .about-copy > .inline-link, .profile-data-visual, .about-profile-card, .skill-card, .project-card, .education-card, .certification-panel, .contact-grid > div:first-child, .contact-details"
 );
+
+function addTiltInteraction(element, { axis, maxX, maxY, baseX = 0, baseY = 0 }) {
+  if (!element || reducedMotion || !finePointer) {
+    return;
+  }
+
+  const reset = () => {
+    element.style.setProperty(`--${axis}-rotate-x`, `${baseX}deg`);
+    element.style.setProperty(`--${axis}-rotate-y`, `${baseY}deg`);
+    element.style.setProperty("--pointer-x", "50%");
+    element.style.setProperty("--pointer-y", "50%");
+  };
+
+  element.addEventListener("pointermove", (event) => {
+    if (event.pointerType === "touch") {
+      return;
+    }
+
+    const bounds = element.getBoundingClientRect();
+    const x = (event.clientX - bounds.left) / Math.max(bounds.width, 1) - 0.5;
+    const y = (event.clientY - bounds.top) / Math.max(bounds.height, 1) - 0.5;
+    element.style.setProperty(`--${axis}-rotate-x`, `${baseX - y * maxX}deg`);
+    element.style.setProperty(`--${axis}-rotate-y`, `${baseY + x * maxY}deg`);
+    element.style.setProperty("--pointer-x", `${(x + 0.5) * 100}%`);
+    element.style.setProperty("--pointer-y", `${(y + 0.5) * 100}%`);
+  }, { passive: true });
+
+  element.addEventListener("pointerleave", reset);
+  reset();
+}
 
 if (!reducedMotion && "IntersectionObserver" in window) {
   document.body.classList.add("motion-ready");
@@ -95,41 +125,25 @@ if ("IntersectionObserver" in window && sections.length > 0) {
   setActiveSection();
 }
 
-if (!reducedMotion && finePointer) {
-  const heroArt = document.querySelector(".hero-art");
+addTiltInteraction(document.querySelector(".hero-art"), {
+  axis: "scene",
+  maxX: 5,
+  maxY: 6
+});
+addTiltInteraction(document.querySelector(".about-profile-card"), {
+  axis: "profile",
+  maxX: 3,
+  maxY: 4,
+  baseY: -3
+});
+document.querySelectorAll(".skill-card").forEach((card) => {
+  addTiltInteraction(card, { axis: "skill", maxX: 4, maxY: 5 });
+});
+document.querySelectorAll(".project-card").forEach((card) => {
+  addTiltInteraction(card, { axis: "card", maxX: 3, maxY: 3.5 });
+});
 
-  if (heroArt) {
-    heroArt.addEventListener("pointermove", (event) => {
-      const bounds = heroArt.getBoundingClientRect();
-      const x = (event.clientX - bounds.left) / bounds.width - 0.5;
-      const y = (event.clientY - bounds.top) / bounds.height - 0.5;
-      heroArt.style.setProperty("--scene-rotate-x", `${-y * 5}deg`);
-      heroArt.style.setProperty("--scene-rotate-y", `${x * 6}deg`);
-    });
-
-    heroArt.addEventListener("pointerleave", () => {
-      heroArt.style.setProperty("--scene-rotate-x", "0deg");
-      heroArt.style.setProperty("--scene-rotate-y", "0deg");
-    });
-  }
-
-  const profileCard = document.querySelector(".about-profile-card");
-
-  if (profileCard) {
-    profileCard.addEventListener("pointermove", (event) => {
-      const bounds = profileCard.getBoundingClientRect();
-      const x = (event.clientX - bounds.left) / bounds.width - 0.5;
-      const y = (event.clientY - bounds.top) / bounds.height - 0.5;
-      profileCard.style.setProperty("--profile-rotate-x", `${-y * 3}deg`);
-      profileCard.style.setProperty("--profile-rotate-y", `${x * 4}deg`);
-    });
-
-    profileCard.addEventListener("pointerleave", () => {
-      profileCard.style.setProperty("--profile-rotate-x", "0deg");
-      profileCard.style.setProperty("--profile-rotate-y", "-3deg");
-    });
-  }
-
+{
   class PortfolioIntro {
     constructor(element) {
       this.element = element;
@@ -159,6 +173,7 @@ if (!reducedMotion && finePointer) {
           size: 0.65 + Math.random() * 0.8
         };
       });
+      this.previousPositions = new Array(this.particles.length);
       this.width = 0;
       this.height = 0;
       this.pixelRatio = 1;
@@ -235,7 +250,7 @@ if (!reducedMotion && finePointer) {
       } else {
         this.motionPreference.addListener(this.onMotionPreferenceChange);
       }
-      this.finishTimer = window.setTimeout(this.finish, 4350);
+      this.finishTimer = window.setTimeout(this.finish, 3450);
       this.frameId = window.requestAnimationFrame(this.render);
     }
 
@@ -263,7 +278,7 @@ if (!reducedMotion && finePointer) {
       const centerY = this.height * 0.455;
       const radius = Math.min(this.width * 0.13, this.height * 0.17, 116);
       const assembly = Math.min(1, elapsed / 1.45);
-      const dissolve = Math.min(1, Math.max(0, (elapsed - 3.2) / 1.05));
+      const dissolve = Math.min(1, Math.max(0, (elapsed - 2.45) / 0.8));
       const dissolveEase = dissolve * dissolve;
       const mouseRotation = this.pointerX * 0.22;
       const rotation = elapsed * 0.24 + mouseRotation;
@@ -318,6 +333,7 @@ if (!reducedMotion && finePointer) {
         const spread = 1 + dissolveEase * (1.5 + (index % 5) * 0.12);
 
         return {
+          index,
           x: centerX + (assembledX - centerX) * spread + (targetX - centerX) * dissolveEase,
           y: centerY + (assembledY - centerY) * spread + (targetY - centerY) * dissolveEase,
           z: rotatedZ,
@@ -325,6 +341,19 @@ if (!reducedMotion && finePointer) {
           alpha: (0.28 + Math.max(0, (particle.z + 1) * 0.36)) * (1 - dissolveEase)
         };
       }).sort((a, b) => a.z - b.z);
+
+      context.beginPath();
+      projectedParticles.forEach((particle) => {
+        const previous = this.previousPositions[particle.index];
+        if (previous && particle.alpha > 0.025) {
+          context.moveTo(previous.x, previous.y);
+          context.lineTo(particle.x, particle.y);
+        }
+        this.previousPositions[particle.index] = { x: particle.x, y: particle.y };
+      });
+      context.strokeStyle = `rgba(59, 130, 246, ${0.14 * (1 - dissolveEase)})`;
+      context.lineWidth = 0.75;
+      context.stroke();
 
       projectedParticles.forEach((particle) => {
         if (particle.alpha <= 0.015) {
@@ -388,6 +417,7 @@ if (!reducedMotion && finePointer) {
           this.canvas.width = 0;
           this.canvas.height = 0;
         }
+        this.previousPositions.length = 0;
       }, 440);
 
       this.completeTimer = window.setTimeout(() => {
@@ -398,19 +428,4 @@ if (!reducedMotion && finePointer) {
 
   const portfolioIntro = new PortfolioIntro(document.querySelector("#portfolio-intro"));
   portfolioIntro.start();
-
-  document.querySelectorAll(".project-card").forEach((card) => {
-    card.addEventListener("pointermove", (event) => {
-      const bounds = card.getBoundingClientRect();
-      const x = (event.clientX - bounds.left) / bounds.width - 0.5;
-      const y = (event.clientY - bounds.top) / bounds.height - 0.5;
-      card.style.setProperty("--card-rotate-x", `${-y * 2.5}deg`);
-      card.style.setProperty("--card-rotate-y", `${x * 2.5}deg`);
-    });
-
-    card.addEventListener("pointerleave", () => {
-      card.style.setProperty("--card-rotate-x", "0deg");
-      card.style.setProperty("--card-rotate-y", "0deg");
-    });
-  });
 }

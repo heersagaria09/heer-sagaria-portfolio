@@ -2308,7 +2308,7 @@ body.motion-ready .skill-card[data-reveal].is-visible:hover {
   content: "";
   transform: scaleX(0);
   transform-origin: left center;
-  animation: intro-progress 4.35s linear forwards;
+  animation: intro-progress 3.45s linear forwards;
 }
 
 .portfolio-intro.is-exiting .intro-copy,
@@ -2566,5 +2566,822 @@ body.motion-ready .about-profile-card[data-reveal].is-visible:hover {
   .about-profile-card:hover {
     transform: none !important;
     transition: none;
+  }
+}
+
+.hero-art {
+  background-image:
+    radial-gradient(320px circle at var(--pointer-x, 50%) var(--pointer-y, 45%), rgb(96 165 250 / 12%), transparent 78%),
+    linear-gradient(rgb(147 197 253 / 5%) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(147 197 253 / 5%) 1px, transparent 1px),
+    radial-gradient(circle at 76% 18%, rgb(37 99 235 / 24%), transparent 35%),
+    linear-gradient(145deg, #172235, #111827 72%);
+  background-size: auto, 34px 34px, 34px 34px, auto, auto;
+  will-change: transform;
+}
+
+.analytics-scene {
+  isolation: isolate;
+  perspective: 1000px;
+}
+
+.analytics-scene::before,
+.analytics-scene::after {
+  position: absolute;
+  z-index: -1;
+  inset: -10% -4%;
+  border-radius: 50%;
+  content: "";
+  pointer-events: none;
+}
+
+.analytics-scene::before {
+  background:
+    radial-gradient(circle, rgb(147 197 253 / 25%) 1px, transparent 1.8px) 0 0 / 28px 28px,
+    linear-gradient(115deg, transparent 15%, rgb(96 165 250 / 9%) 50%, transparent 82%);
+  mask-image: radial-gradient(ellipse, #000 10%, transparent 72%);
+  opacity: .58;
+  transform: translateZ(-28px);
+}
+
+.analytics-scene::after {
+  border: 1px solid rgb(147 197 253 / 10%);
+  box-shadow: 0 0 55px rgb(37 99 235 / 8%), inset 0 0 45px rgb(37 99 235 / 7%);
+  transform: translateZ(-15px) rotateX(68deg) rotateZ(-20deg);
+}
+
+.scene-orbit-outer {
+  animation: orbit-drift 28s linear infinite;
+}
+
+.scene-orbit-inner {
+  animation: orbit-counter-drift 24s linear infinite;
+}
+
+.data-sphere {
+  z-index: 1;
+  animation: sphere-float 5.8s ease-in-out infinite;
+}
+
+.data-sphere::before {
+  transform-origin: center;
+  animation: sphere-latitude 5s ease-in-out infinite alternate;
+}
+
+.data-sphere::after {
+  transform-origin: center;
+  animation: sphere-longitude 8s linear infinite;
+}
+
+.scene-card-chart {
+  animation: chart-card-float 5.4s ease-in-out infinite;
+}
+
+.scene-card-signal {
+  animation: signal-card-float 6.2s ease-in-out infinite;
+}
+
+.scene-bars i {
+  transform-origin: center bottom;
+  animation: bar-breathe 2.5s ease-in-out infinite alternate;
+}
+
+.scene-bars i:nth-child(2) { animation-delay: .2s; }
+.scene-bars i:nth-child(3) { animation-delay: .4s; }
+.scene-bars i:nth-child(4) { animation-delay: .6s; }
+.scene-bars i:nth-child(5) { animation-delay: .8s; }
+
+.scene-card-signal path {
+  stroke-dasharray: 170;
+  stroke-dashoffset: 170;
+  animation: chart-trace 3s ease-in-out infinite alternate;
+}
+
+.scene-card-signal circle {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: signal-pulse 2.2s ease-in-out infinite;
+}
+
+.scene-card-signal circle:last-child {
+  animation-delay: .45s;
+}
+
+.scene-chip {
+  position: absolute;
+  z-index: 4;
+  padding: 6px 9px;
+  border: 1px solid rgb(191 219 254 / 25%);
+  border-radius: 999px;
+  background: rgb(15 23 42 / 72%);
+  box-shadow: 0 8px 22px rgb(0 0 0 / 18%), inset 0 1px rgb(255 255 255 / 8%);
+  color: #dbeafe;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  backdrop-filter: blur(10px);
+  transform: translateZ(88px);
+  animation: chip-float 5s ease-in-out infinite;
+}
+
+.scene-chip-python {
+  top: 8%;
+  left: 7%;
+}
+
+.scene-chip-sql {
+  top: 3%;
+  right: 20%;
+  animation-delay: .65s;
+}
+
+.scene-chip-pandas {
+  bottom: 3%;
+  left: 38%;
+  animation-delay: 1.2s;
+}
+
+.scene-chip-ml {
+  top: 51%;
+  right: 2%;
+  animation-delay: 1.8s;
+}
+
+body:not(.intro-sequence-active) .hero-copy.is-visible > * {
+  animation: hero-item-reveal .58s var(--ease) both;
+}
+
+.hero-copy.is-visible > :nth-child(1) { animation-delay: 30ms; }
+.hero-copy.is-visible > :nth-child(2) { animation-delay: 100ms; }
+.hero-copy.is-visible > :nth-child(3) { animation-delay: 170ms; }
+.hero-copy.is-visible > :nth-child(4) { animation-delay: 240ms; }
+.hero-copy.is-visible > :nth-child(5) { animation-delay: 310ms; }
+.hero-copy.is-visible > :nth-child(6) { animation-delay: 380ms; }
+
+.about-intro {
+  isolation: isolate;
+}
+
+.about-intro > :not(.profile-data-visual) {
+  position: relative;
+  z-index: 1;
+}
+
+.profile-data-visual {
+  position: absolute;
+  z-index: 0;
+  right: -14%;
+  bottom: -3%;
+  width: min(112%, 470px);
+  overflow: visible;
+  opacity: .34;
+  pointer-events: none;
+}
+
+.profile-viz-grid {
+  fill: none;
+  stroke: #60a5fa;
+  stroke-dasharray: 2 7;
+  stroke-width: 1;
+  opacity: .32;
+}
+
+.profile-viz-line {
+  fill: none;
+  stroke: #2563eb;
+  stroke-dasharray: 520;
+  stroke-dashoffset: 0;
+  stroke-linecap: round;
+  stroke-width: 3;
+}
+
+.profile-data-visual.is-visible .profile-viz-line {
+  animation: viz-line-reveal 1.8s var(--ease) .2s forwards;
+}
+
+.profile-viz-point {
+  fill: #fff;
+  stroke: #2563eb;
+  stroke-width: 3;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.profile-data-visual.is-visible .profile-viz-point {
+  animation: signal-pulse 2.8s ease-in-out infinite;
+}
+
+.profile-viz-bar {
+  fill: rgb(37 99 235 / 26%);
+  transform-box: fill-box;
+  transform-origin: center bottom;
+}
+
+.profile-data-visual.is-visible .profile-viz-bar {
+  animation: bar-breathe 2.8s ease-in-out infinite alternate;
+}
+
+.profile-viz-bar:nth-of-type(2) { animation-delay: .3s; }
+.profile-viz-bar:nth-of-type(3) { animation-delay: .6s; }
+
+.profile-floating-card {
+  animation: badge-float 5s ease-in-out infinite;
+}
+
+.profile-card-tags li {
+  transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+}
+
+.profile-card-tags li:hover {
+  transform: translateY(-3px);
+  background: #fff;
+  box-shadow: 0 7px 16px rgb(37 99 235 / 12%);
+}
+
+.about-profile-card.is-visible .profile-card-tags li {
+  animation: tag-pop .42s var(--ease) both;
+}
+
+.about-profile-card.is-visible .profile-card-tags li:nth-child(2) { animation-delay: 80ms; }
+.about-profile-card.is-visible .profile-card-tags li:nth-child(3) { animation-delay: 160ms; }
+
+.about-copy > p[data-reveal],
+.about-copy > .inline-link[data-reveal] {
+  transition-duration: .72s;
+}
+
+.about-copy > p[data-reveal]:nth-child(1) { transition-delay: 30ms; }
+.about-copy > p[data-reveal]:nth-child(2) { transition-delay: 140ms; }
+.about-copy > p[data-reveal]:nth-child(3) { transition-delay: 250ms; }
+.about-copy > .inline-link[data-reveal] { transition-delay: 340ms; }
+
+.skill-grid {
+  perspective: 1300px;
+}
+
+.skill-card {
+  position: relative;
+  overflow: hidden;
+  border-color: rgb(37 99 235 / 10%);
+  background: linear-gradient(145deg, rgb(255 255 255 / 96%), rgb(241 247 255 / 88%));
+  transform: perspective(1000px) rotateX(var(--skill-rotate-x, 0deg)) rotateY(var(--skill-rotate-y, 0deg));
+  transform-style: preserve-3d;
+  transition: transform .28s var(--ease), box-shadow .28s var(--ease), border-color .25s ease;
+}
+
+.skill-card::before {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(260px circle at var(--pointer-x, 50%) var(--pointer-y, 50%), rgb(96 165 250 / 17%), transparent 76%);
+  content: "";
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .25s ease;
+}
+
+.skill-card:hover::before {
+  opacity: 1;
+}
+
+.skill-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.skill-glyphs {
+  position: absolute !important;
+  z-index: 2 !important;
+  top: 17px;
+  right: 18px;
+  display: flex;
+  gap: 4px;
+  transform: translateZ(28px);
+}
+
+.skill-glyphs > span {
+  display: grid;
+  min-width: 30px;
+  height: 32px;
+  place-items: center;
+  padding: 0 6px;
+  border: 1px solid rgb(37 99 235 / 16%);
+  border-radius: 10px;
+  background: linear-gradient(145deg, #fff, #eaf3ff);
+  box-shadow: 0 7px 18px rgb(37 99 235 / 8%), inset 0 1px #fff;
+  color: #1d4ed8;
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: .02em;
+}
+
+.skill-card h3 {
+  transform: translateZ(15px);
+}
+
+.skill-card p {
+  transform: translateZ(8px);
+}
+
+.skill-card:hover {
+  border-color: rgb(37 99 235 / 28%);
+  box-shadow: 0 20px 38px rgb(37 99 235 / 12%);
+  transform: perspective(1000px) rotateX(var(--skill-rotate-x, 0deg)) rotateY(var(--skill-rotate-y, 0deg)) translateY(-5px);
+}
+
+.skill-card.is-visible .skill-glyphs {
+  animation: glyph-arrive .55s var(--ease) both;
+}
+
+.skill-card.is-visible:hover .skill-glyphs {
+  animation: glyph-float 3.2s ease-in-out infinite;
+}
+
+body.motion-ready .skill-card[data-reveal] {
+  transform: translateY(18px) perspective(1000px) rotateX(var(--skill-rotate-x, 0deg)) rotateY(var(--skill-rotate-y, 0deg));
+}
+
+body.motion-ready .skill-card[data-reveal].is-visible {
+  transform: perspective(1000px) rotateX(var(--skill-rotate-x, 0deg)) rotateY(var(--skill-rotate-y, 0deg));
+}
+
+body.motion-ready .skill-card[data-reveal].is-visible:hover {
+  transform: perspective(1000px) rotateX(var(--skill-rotate-x, 0deg)) rotateY(var(--skill-rotate-y, 0deg)) translateY(-5px);
+}
+
+.project-card {
+  position: relative;
+  transform-style: preserve-3d;
+}
+
+.project-card::before {
+  position: absolute;
+  z-index: 3;
+  inset: 0;
+  border: 1px solid rgb(191 219 254 / 18%);
+  border-radius: inherit;
+  background: radial-gradient(420px circle at var(--pointer-x, 50%) var(--pointer-y, 50%), rgb(96 165 250 / 9%), transparent 74%);
+  content: "";
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .28s ease;
+}
+
+.project-card:hover::before {
+  opacity: 1;
+}
+
+.project-cover {
+  transform: translateZ(12px);
+  transform-style: preserve-3d;
+}
+
+.project-cover::after {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(115deg, transparent 25%, rgb(255 255 255 / 13%) 50%, transparent 68%),
+    linear-gradient(rgb(147 197 253 / 8%) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(147 197 253 / 8%) 1px, transparent 1px);
+  background-size: 220% 100%, 32px 32px, 32px 32px;
+  content: "";
+  opacity: .15;
+  pointer-events: none;
+  transition: background-position .65s ease, opacity .3s ease;
+}
+
+.project-card:hover .project-cover::after {
+  background-position: 100% 0, 0 0, 0 0;
+  opacity: .38;
+}
+
+.project-content {
+  transform: translateZ(18px);
+}
+
+.project-card:hover .project-cover > img {
+  transform: scale(1.035) translateZ(8px);
+}
+
+.house-line {
+  stroke-dasharray: 440;
+  stroke-dashoffset: 440;
+}
+
+.project-card.is-visible .house-line {
+  animation: viz-line-reveal 1.6s var(--ease) .15s forwards;
+}
+
+.house-sun {
+  animation: ambient-float 5.5s ease-in-out infinite;
+}
+
+.case-study[open] .case-study-body {
+  animation: case-study-enter .34s var(--ease) both;
+}
+
+.case-study summary {
+  transition: color .2s ease;
+}
+
+.case-study summary:hover {
+  color: #93c5fd;
+}
+
+.credentials-grid {
+  align-items: start;
+}
+
+.education-panel {
+  position: relative;
+  perspective: 900px;
+}
+
+.education-card {
+  position: relative;
+  overflow: visible;
+  border-left-color: transparent;
+  background: linear-gradient(145deg, rgb(255 255 255 / 94%), rgb(239 246 255 / 84%));
+  transform-style: preserve-3d;
+  transition: transform .3s var(--ease), box-shadow .3s ease;
+}
+
+.education-card::before {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: -1px;
+  width: 2px;
+  border-radius: 99px;
+  background: linear-gradient(#93c5fd, #2563eb);
+  content: "";
+  transform: scaleY(0);
+  transform-origin: top;
+  transition: transform .9s var(--ease) .15s;
+}
+
+.education-card::after {
+  position: absolute;
+  top: 24px;
+  left: -5px;
+  width: 10px;
+  height: 10px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  background: #2563eb;
+  box-shadow: 0 0 0 4px rgb(37 99 235 / 15%), 0 0 18px rgb(37 99 235 / 34%);
+  content: "";
+}
+
+.education-card.is-visible::before {
+  transform: scaleY(1);
+}
+
+.education-cap {
+  position: absolute;
+  top: 17px;
+  right: 18px;
+  width: 58px;
+  height: 44px;
+  overflow: visible;
+  filter: drop-shadow(0 8px 12px rgb(37 99 235 / 18%));
+  transform-origin: center;
+  animation: cap-hover 5.4s ease-in-out infinite;
+}
+
+.cap-top {
+  fill: #2563eb;
+  stroke: #1d4ed8;
+  stroke-width: 2;
+}
+
+.cap-base,
+.cap-tassel {
+  fill: none;
+  stroke: #1d4ed8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 3;
+}
+
+.cap-tassel-end {
+  fill: #60a5fa;
+}
+
+.education-card h3 {
+  max-width: calc(100% - 40px);
+}
+
+.certification-panel {
+  padding: clamp(18px, 3vw, 28px);
+  border: 1px solid rgb(37 99 235 / 10%);
+  border-radius: 20px;
+  background: linear-gradient(145deg, rgb(255 255 255 / 80%), rgb(240 246 255 / 82%));
+  box-shadow: 0 18px 45px rgb(31 41 55 / 6%);
+  backdrop-filter: blur(14px);
+}
+
+.certificate-list {
+  display: grid;
+  gap: 10px;
+  border: 0;
+}
+
+.certificate-list li {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  padding: 13px;
+  border: 1px solid rgb(37 99 235 / 10%);
+  border-radius: 14px;
+  background: rgb(255 255 255 / 76%);
+  box-shadow: 0 8px 20px rgb(31 41 55 / 3%);
+  transition: transform .24s var(--ease), border-color .24s ease, box-shadow .24s ease;
+}
+
+.certificate-list li::before {
+  width: 32px;
+  height: 32px;
+  border: 1px solid rgb(37 99 235 / 14%);
+  border-radius: 11px;
+  background:
+    radial-gradient(circle at 36% 30%, #fff 0 8%, transparent 10%),
+    linear-gradient(145deg, #dbeafe, #eff6ff 58%, #bfdbfe);
+  box-shadow: inset 0 1px #fff, 0 5px 12px rgb(37 99 235 / 10%);
+  content: "";
+}
+
+.certificate-list li:hover {
+  transform: translateY(-2px);
+  border-color: rgb(37 99 235 / 27%);
+  box-shadow: 0 13px 26px rgb(37 99 235 / 9%);
+}
+
+.certificate-list li > div:first-of-type {
+  min-width: 0;
+}
+
+.certificate-list strong {
+  line-height: 1.4;
+}
+
+.certificate-list a {
+  padding: 7px 9px;
+  border: 1px solid rgb(37 99 235 / 16%);
+  border-radius: 9px;
+  background: #fff;
+  text-decoration: none;
+  transition: transform .2s ease, background .2s ease, border-color .2s ease;
+}
+
+.certificate-list a:hover {
+  transform: translateY(-2px);
+  border-color: rgb(37 99 235 / 40%);
+  background: #eff6ff;
+  text-decoration: none;
+}
+
+.section-contact {
+  isolation: isolate;
+}
+
+.section-contact::before {
+  position: absolute;
+  z-index: -1;
+  top: 12%;
+  right: 20%;
+  width: clamp(108px, 15vw, 190px);
+  aspect-ratio: 1;
+  border: 1px solid rgb(191 219 254 / 35%);
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 34% 28%, rgb(255 255 255 / 74%) 0 2%, transparent 3%),
+    radial-gradient(circle at 35% 30%, rgb(147 197 253 / 90%), rgb(37 99 235 / 62%) 36%, rgb(30 58 138 / 38%) 72%, transparent 74%);
+  box-shadow: inset -18px -20px 35px rgb(17 24 39 / 38%), 0 0 70px rgb(37 99 235 / 26%);
+  content: "";
+  opacity: .56;
+  animation: ambient-float 7s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.contact-grid {
+  position: relative;
+  z-index: 1;
+}
+
+.contact-details {
+  backdrop-filter: blur(8px);
+}
+
+.contact-row a,
+.contact-socials a,
+.hero-socials a {
+  transition: color .2s ease, transform .2s ease;
+}
+
+.contact-socials a:hover,
+.hero-socials a:hover {
+  transform: translateY(-2px);
+}
+
+.button-primary,
+.button-light {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.button-primary::after,
+.button-light::after {
+  position: absolute;
+  z-index: -1;
+  top: -80%;
+  bottom: -80%;
+  left: -45%;
+  width: 30%;
+  background: linear-gradient(90deg, transparent, rgb(255 255 255 / 32%), transparent);
+  content: "";
+  transform: rotate(22deg) translateX(-180%);
+  transition: transform .55s ease;
+}
+
+.button-primary:hover::after,
+.button-light:hover::after {
+  transform: rotate(22deg) translateX(520%);
+}
+
+@keyframes hero-item-reveal {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes sphere-float {
+  0%, 100% { transform: translate(-50%, -50%) translateZ(38px) translateY(0); }
+  50% { transform: translate(-50%, -50%) translateZ(38px) translateY(-8px); }
+}
+
+@keyframes ambient-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-7px); }
+}
+
+@keyframes sphere-latitude {
+  from { transform: scaleX(.78) rotateX(-14deg); }
+  to { transform: scaleX(1) rotateX(14deg); }
+}
+
+@keyframes sphere-longitude {
+  from { transform: rotateY(0deg); }
+  to { transform: rotateY(360deg); }
+}
+
+@keyframes orbit-drift {
+  from { transform: translate(-50%, -50%) rotateX(68deg) rotateZ(-24deg); }
+  to { transform: translate(-50%, -50%) rotateX(68deg) rotateZ(336deg); }
+}
+
+@keyframes orbit-counter-drift {
+  from { transform: translate(-50%, -50%) rotateY(62deg) rotateZ(25deg); }
+  to { transform: translate(-50%, -50%) rotateY(62deg) rotateZ(-335deg); }
+}
+
+@keyframes chart-card-float {
+  0%, 100% { transform: translateZ(68px) rotateY(12deg) rotateX(5deg) translateY(0); }
+  50% { transform: translateZ(68px) rotateY(12deg) rotateX(5deg) translateY(-7px); }
+}
+
+@keyframes signal-card-float {
+  0%, 100% { transform: translateZ(80px) rotateY(-12deg) rotateX(5deg) translateY(0); }
+  50% { transform: translateZ(80px) rotateY(-12deg) rotateX(5deg) translateY(6px); }
+}
+
+@keyframes chip-float {
+  0%, 100% { transform: translateZ(88px) translateY(0); }
+  50% { transform: translateZ(88px) translateY(-5px); }
+}
+
+@keyframes bar-breathe {
+  from { transform: scaleY(.82); }
+  to { transform: scaleY(1.08); }
+}
+
+@keyframes chart-trace {
+  from { stroke-dashoffset: 170; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes signal-pulse {
+  0%, 100% { opacity: .75; transform: scale(.88); }
+  50% { opacity: 1; transform: scale(1.18); }
+}
+
+@keyframes viz-line-reveal {
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes badge-float {
+  0%, 100% { transform: translateZ(50px) translateY(0); }
+  50% { transform: translateZ(50px) translateY(-5px); }
+}
+
+@keyframes tag-pop {
+  from { opacity: 0; transform: translateY(6px) scale(.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes glyph-arrive {
+  from { opacity: 0; transform: translateZ(28px) rotate(-8deg) scale(.86); }
+  to { opacity: 1; transform: translateZ(28px) rotate(0) scale(1); }
+}
+
+@keyframes glyph-float {
+  0%, 100% { transform: translateZ(28px) translateY(0); }
+  50% { transform: translateZ(28px) translateY(-4px); }
+}
+
+@keyframes cap-hover {
+  0%, 100% { transform: translateY(0) rotateY(-10deg); }
+  50% { transform: translateY(-5px) rotateY(10deg); }
+}
+
+@keyframes case-study-enter {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 700px) {
+  .scene-chip {
+    font-size: 7px;
+    padding: 5px 7px;
+  }
+
+  .scene-chip-python { top: 10%; left: 3%; }
+  .scene-chip-sql { top: 2%; right: 17%; }
+  .scene-chip-pandas { bottom: 2%; left: 34%; }
+  .scene-chip-ml { top: 53%; right: 8px; }
+
+  .profile-data-visual {
+    right: 0;
+    bottom: 0;
+    width: 100%;
+  }
+
+  .section-contact::before {
+    top: 3%;
+    right: 6%;
+    opacity: .32;
+  }
+}
+
+@media (max-width: 420px) {
+  .scene-chip-ml {
+    top: 45%;
+  }
+
+  .scene-chip-pandas {
+    left: 32%;
+  }
+
+  .certificate-list li {
+    grid-template-columns: 28px minmax(0, 1fr) auto;
+    gap: 8px;
+    padding: 11px 9px;
+  }
+
+  .certificate-list li::before {
+    width: 26px;
+    height: 26px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body:not(.intro-sequence-active) .hero-copy.is-visible > *,
+  .data-sphere,
+  .data-sphere::before,
+  .data-sphere::after,
+  .scene-orbit-outer,
+  .scene-orbit-inner,
+  .scene-card-chart,
+  .scene-card-signal,
+  .scene-chip,
+  .scene-bars i,
+  .scene-card-signal path,
+  .scene-card-signal circle,
+  .profile-floating-card,
+  .profile-data-visual.is-visible .profile-viz-line,
+  .profile-data-visual.is-visible .profile-viz-point,
+  .profile-data-visual.is-visible .profile-viz-bar,
+  .about-profile-card.is-visible .profile-card-tags li,
+  .skill-card.is-visible .skill-glyphs,
+  .education-cap,
+  .house-sun,
+  .section-contact::before {
+    animation: none !important;
+  }
+
+  .project-cover::after,
+  .skill-card::before,
+  .project-card::before {
+    transition: none !important;
   }
 }
