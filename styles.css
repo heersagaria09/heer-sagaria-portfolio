@@ -1511,6 +1511,12 @@ summary:focus-visible {
   }
 }
 
+a[href]:not(.button):not(.wordmark):not(.footer-mark):hover,
+a[href]:not(.button):not(.wordmark):not(.footer-mark):focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
 .site-header {
   background: rgb(255 255 255 / 90%);
   border-bottom-color: rgb(31 41 55 / 8%);
