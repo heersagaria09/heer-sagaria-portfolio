@@ -16,12 +16,12 @@ endobj
 endobj
 3 0 obj
 <<
-/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R ]
-/Contents 18 0 R
+/Annots [ 4 0 R 6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R 24 0 R 26 0 R 28 0 R 30 0 R ]
+/Contents 48 0 R
 /MediaBox [ 0 0 595.2756 841.8898 ]
 /Parent 2 0 R
 /Resources <<
-/Font 19 0 R
+/Font 33 0 R
 /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >>
 /Rotate 0
@@ -42,12 +42,30 @@ endobj
 /Subtype /Link
 /Type /Annot
 /AP <<
-/R 34 0 R
+/R 5 0 R
 >>
 /H /N
 >>
 endobj
 5 0 obj
+<<
+/Type /XObject
+/Subtype /Form
+/FormType 1
+/BBox [ 0.0 0.0 62.5078 9.6 ]
+/Resources <<
+>>
+/Length 58
+>>
+stream
+q
+0.1451 0.3882 0.9216 RG
+0.7 w
+0.5 1.0 m 62.008 1.0 l S
+Q
+endstream
+endobj
+6 0 obj
 <<
 /A <<
 /S /URI
@@ -59,12 +77,30 @@ endobj
 /Subtype /Link
 /Type /Annot
 /AP <<
-/R 35 0 R
+/R 7 0 R
 >>
 /H /N
 >>
 endobj
-6 0 obj
+7 0 obj
+<<
+/Type /XObject
+/Subtype /Form
+/FormType 1
+/BBox [ 0.0 0.0 104.6211 9.6 ]
+/Resources <<
+>>
+/Length 59
+>>
+stream
+q
+0.1451 0.3882 0.9216 RG
+0.7 w
+0.5 1.0 m 104.121 1.0 l S
+Q
+endstream
+endobj
+8 0 obj
 <<
 /A <<
 /S /URI
@@ -76,12 +112,30 @@ endobj
 /Subtype /Link
 /Type /Annot
 /AP <<
-/R 36 0 R
+/R 9 0 R
 >>
 /H /N
 >>
 endobj
-7 0 obj
+9 0 obj
+<<
+/Type /XObject
+/Subtype /Form
+/FormType 1
+/BBox [ 0.0 0.0 43.9153 9.12 ]
+/Resources <<
+>>
+/Length 58
+>>
+stream
+q
+0.1451 0.3882 0.9216 RG
+0.7 w
+0.5 1.0 m 43.415 1.0 l S
+Q
+endstream
+endobj
+10 0 obj
 <<
 /A <<
 /S /URI
@@ -93,12 +147,30 @@ endobj
 /Subtype /Link
 /Type /Annot
 /AP <<
-/R 37 0 R
+/R 11 0 R
 >>
 /H /N
 >>
 endobj
-8 0 obj
+11 0 obj
+<<
+/Type /XObject
+/Subtype /Form
+/FormType 1
+/BBox [ 0.0 0.0 35.0536 9.12 ]
+/Resources <<
+>>
+/Length 58
+>>
+stream
+q
+0.1451 0.3882 0.9216 RG
+0.7 w
+0.5 1.0 m 34.554 1.0 l S
+Q
+endstream
+endobj
+12 0 obj
 <<
 /A <<
 /S /URI
@@ -110,12 +182,30 @@ endobj
 /Subtype /Link
 /Type /Annot
 /AP <<
-/R 38 0 R
+/R 13 0 R
 >>
 /H /N
 >>
 endobj
-9 0 obj
+13 0 obj
+<<
+/Type /XObject
+/Subtype /Form
+/FormType 1
+/BBox [ 0.0 0.0 28.7115 9.12 ]
+/Resources <<
+>>
+/Length 58
+>>
+stream
+q
+0.1451 0.3882 0.9216 RG
+0.7 w
+0.5 1.0 m 28.212 1.0 l S
+Q
+endstream
+endobj
+14 0 obj
 <<
 /A <<
 /S /URI
@@ -127,12 +217,30 @@ endobj
 /Subtype /Link
 /Type /Annot
 /AP <<
-/R 39 0 R
+/R 15 0 R
 >>
 /H /N
 >>
 endobj
-10 0 obj
+15 0 obj
+<<
+/Type /XObject
+/Subtype /Form
+/FormType 1
+/BBox [ 0.0 0.0 40.965 9.12 ]
+/Resources <<
+>>
+/Length 58
+>>
+stream
+q
+0.1451 0.3882 0.9216 RG
+0.7 w
+0.5 1.0 m 40.465 1.0 l S
+Q
+endstream
+endobj
+16 0 obj
 <<
 /A <<
 /S /URI
@@ -140,16 +248,34 @@ endobj
 /URI (https\072\057\057github\056com\057heersagaria09\057RetailPulse)
 >>
 /Border [ 0 0 0 ]
-/Rect [ 46 478.2773 344.2326 489.2773 ]
+/Rect [ 46 478.2773 279.959619 489.2773 ]
 /Subtype /Link
 /Type /Annot
 /AP <<
-/R 40 0 R
+/R 49 0 R
 >>
 /H /N
 >>
 endobj
-11 0 obj
+17 0 obj
+<<
+/Type /XObject
+/Subtype /Form
+/FormType 1
+/BBox [ 0.0 0.0 298.2326 11 ]
+/Resources <<
+>>
+/Length 59
+>>
+stream
+q
+0.1451 0.3882 0.9216 RG
+0.7 w
+0.5 1.0 m 297.733 1.0 l S
+Q
+endstream
+endobj
+18 0 obj
 <<
 /A <<
 /S /URI
@@ -161,12 +287,30 @@ endobj
 /Subtype /Link
 /Type /Annot
 /AP <<
-/R 41 0 R
+/R 19 0 R
 >>
 /H /N
 >>
 endobj
-12 0 obj
+19 0 obj
+<<
+/Type /XObject
+/Subtype /Form
+/FormType 1
+/BBox [ 0.0 0.0 223.0302 11 ]
+/Resources <<
+>>
+/Length 59
+>>
+stream
+q
+0.1451 0.3882 0.9216 RG
+0.7 w
+0.5 1.0 m 222.530 1.0 l S
+Q
+endstream
+endobj
+20 0 obj
 <<
 /A <<
 /S /URI
@@ -178,12 +322,30 @@ endobj
 /Subtype /Link
 /Type /Annot
 /AP <<
-/R 42 0 R
+/R 21 0 R
 >>
 /H /N
 >>
 endobj
-13 0 obj
+21 0 obj
+<<
+/Type /XObject
+/Subtype /Form
+/FormType 1
+/BBox [ 0.0 0.0 143.9427 11 ]
+/Resources <<
+>>
+/Length 59
+>>
+stream
+q
+0.1451 0.3882 0.9216 RG
+0.7 w
+0.5 1.0 m 143.443 1.0 l S
+Q
+endstream
+endobj
+22 0 obj
 <<
 /A <<
 /S /URI
@@ -195,12 +357,30 @@ endobj
 /Subtype /Link
 /Type /Annot
 /AP <<
-/R 43 0 R
+/R 23 0 R
 >>
 /H /N
 >>
 endobj
-14 0 obj
+23 0 obj
+<<
+/Type /XObject
+/Subtype /Form
+/FormType 1
+/BBox [ 0.0 0.0 247.2835 11 ]
+/Resources <<
+>>
+/Length 59
+>>
+stream
+q
+0.1451 0.3882 0.9216 RG
+0.7 w
+0.5 1.0 m 246.784 1.0 l S
+Q
+endstream
+endobj
+24 0 obj
 <<
 /A <<
 /S /URI
@@ -212,12 +392,30 @@ endobj
 /Subtype /Link
 /Type /Annot
 /AP <<
-/R 44 0 R
+/R 50 0 R
 >>
 /H /N
 >>
 endobj
-15 0 obj
+25 0 obj
+<<
+/Type /XObject
+/Subtype /Form
+/FormType 1
+/BBox [ 0.0 0.0 145.713 10.4 ]
+/Resources <<
+>>
+/Length 59
+>>
+stream
+q
+0.1451 0.3882 0.9216 RG
+0.7 w
+0.5 1.0 m 145.213 1.0 l S
+Q
+endstream
+endobj
+26 0 obj
 <<
 /A <<
 /S /URI
@@ -229,12 +427,30 @@ endobj
 /Subtype /Link
 /Type /Annot
 /AP <<
-/R 45 0 R
+/R 51 0 R
 >>
 /H /N
 >>
 endobj
-16 0 obj
+27 0 obj
+<<
+/Type /XObject
+/Subtype /Form
+/FormType 1
+/BBox [ 0.0 0.0 159.6625 10.4 ]
+/Resources <<
+>>
+/Length 59
+>>
+stream
+q
+0.1451 0.3882 0.9216 RG
+0.7 w
+0.5 1.0 m 159.162 1.0 l S
+Q
+endstream
+endobj
+28 0 obj
 <<
 /A <<
 /S /URI
@@ -246,12 +462,30 @@ endobj
 /Subtype /Link
 /Type /Annot
 /AP <<
-/R 46 0 R
+/R 52 0 R
 >>
 /H /N
 >>
 endobj
-17 0 obj
+29 0 obj
+<<
+/Type /XObject
+/Subtype /Form
+/FormType 1
+/BBox [ 0.0 0.0 184.8801 10.4 ]
+/Resources <<
+>>
+/Length 59
+>>
+stream
+q
+0.1451 0.3882 0.9216 RG
+0.7 w
+0.5 1.0 m 184.380 1.0 l S
+Q
+endstream
+endobj
+30 0 obj
 <<
 /A <<
 /S /URI
@@ -263,12 +497,30 @@ endobj
 /Subtype /Link
 /Type /Annot
 /AP <<
-/R 47 0 R
+/R 53 0 R
 >>
 /H /N
 >>
 endobj
-18 0 obj
+31 0 obj
+<<
+/Type /XObject
+/Subtype /Form
+/FormType 1
+/BBox [ 0.0 0.0 230.3556 10.4 ]
+/Resources <<
+>>
+/Length 59
+>>
+stream
+q
+0.1451 0.3882 0.9216 RG
+0.7 w
+0.5 1.0 m 229.856 1.0 l S
+Q
+endstream
+endobj
+32 0 obj
 <<
 /Filter [ /ASCII85Decode /FlateDecode ]
 /Length 3145
@@ -277,15 +529,15 @@ stream
 Gau`Vhfn(g&q8/60i'ssX`=:Y]7%5COG#2//1,^=:\R$YHNIqmMb8#qo^n3Z7ku57)nbO'ZnEsb@qfO3o?B4hFhn(`>k=?u!,"+_n\PI]K@q9TJK;OB"G>CL+"+IT$UFpOTPMSf&jo]ir,Ha8gUs^Sr;^F5\<1PsD@h=#ZQ-VG04I#"j!GAjY2Aoh&8]\_'@-ccJ0-GW*usbO]k8pEH8QO5+miS/VSh9b0`)kup)iLCZ0fM-2lbK;h&pg&(i2Es4[0'2n_>fjl4s7>*/O!lZ/g1Keq;hh2u7YTm&0=n>ke(r_sm^rKAL]4*+-Qj4M/1!LV7eA[a[CM^2No*duK(6anq:r0:_"uH_"SmiIuI=#Ca@<ldie+U+#;Up@$QK7djOSZrc*?PflQ@/@_d1-\<cA$]Kfl*]X*AE?PWo`rRh"A&">e^[LD1CG$3Q,RYeE8\/7'haKgZZSPoMqeO7+=8h5@qu#R/S*5]Ga%a4+`uO-E[^4O+le7KkR?9\(ge;>s2l#?V;9U'ja1i&.LZ>-\Fuc'uh4>WWYJFVt^H!AuH[j(WYBo(8ChN'^4,1ch(Z(_8ETD6E]t+lsYm7^$hB7C6j[j/m/g,7`gZsST',[O;Y8eicF61)MmiK#T-i1pMHqeFd&bkPWolY3Ll]Z=l=VF5\*PELeY&AMY0Y+W9=NY@R]<2"q"YC&HXH<cJZY,XWU!JWsV,0FG;(OMVmpJsEBSe-N\H&V/*(pH'_1[W%_/2ac:e7V;(<e;OE\4[3,Z?NE%-0Q_9EHeSZ;sV)>*-H?=ca:cSnpS:-"1RX1MHk=F!sSfUa6(0,"fP;=peRfQ9[3g@mMmq[1`C]bS30[EGn4%GcsP-$!8[^mP'#R#(3i<6<,=3CJ_ZMdCc%?;@,Cf'\][l&)E!+O)Wm,o@n_42S9p:m^a(GqQ[B[_c/5.XQP"4Zg-iL);GA&2@"qls%8*sEFF8=0Xg*/of.:9/'rhX,j.0"A;g2A-!o&qIlZclA7T$(!kNP6L*+6SpA<E^CAIgr'Z>/33I^a&aM-&9T&]Xn!RL;I>I.STG,$aM2g*q8fOOf`AdDerTsZgV#G5%a.Eo7L(rgaN$^6o7kl']''HS4"AqU*5GhDJE+T5k2)Pq;U*6-53H;Or2':;P>^CKaQc.=lEV\?l_JeSA?(V=[l/%,gJI1+no#6GuCc\SCMa7!5tNtT)%2ThX*7A0AXI'*5ad>T6r?tdAKi(EJIV)3\]V\S6D-na'T<Pb?-U_5k_%aKDC^UHHXU8Y0`putifmZ=A>+Q//'hWKf90-1&H#AFYR7W^8=T\/[l#q9p>/JqR.A8T.?;(KX$UN6f@,]bU18S@[eWfDZ-<h"]f:>X!flV.s1D2MGr9iG:&I@`Jl1Ie19G;LPer*Ae3)(7eLWJ.p.i<*MRq75$8^KF!cC>9%D/&LMB7Yb$f#+mY]nF:U&.MN'KPUQG9m^OYpVGC'0ThH<\;5R"q=tlW\>g:?[U"%IOiK#DFCoC8J(UP_jHm*8gcZ\1uCZe*[K^W<g3GT/Ula;;6CL/Xgq3_ETWmt8hcnST]kPX1g9?n=^U!FUE>OWei50qW.9<-4V<Ae\Pe9,TrD%+)hUd.YV[&)O"s+0GPD701k&UA<2bmMYn#7I^-O\b0Jg[#1YY@5H`$IiU4o5;pI[2,X4gMLd'od&j"2*J(pPFAc-H)mh&_A!`YCf3!Ed"/MqdLrC0PVA>pPD1g'0Pp'FaQ8p*Oi),9S*S100H6P^Dm+_@&q7NgTiTZem)0FODTs\H[1*jBo^A4ZhPS3\+AH9(Sde/aiT4J&Ir<PT?Z2\c6.@G6qrlCu1Cm/8*7fEnX,-FOJZ+e%#t8#b,)kmH=eiYje'ofIcScGucIQKJ?FW(Bd=K"ai0`*rDJD)lOB*kG;K771c&q<!r\IMOs7UmEIoN?SU@)=V'.J#hWT?#YclH+??gDWUPpu<(i.CN?gXWr!Lo.^Kf]7b,2>=2H9Ig6F,JWXN+7L/jo5-0G;RNTCZ8Mni^dX9XmKKph.UJcu?RA-S5t2P@1t-`YPVC1E7&WiO=P".1OSuon\([on+Fj^qAL5LB9)G=br?l[2;j[j7Br6e>Uhcs6G_:C)>heR.[1TU<H[jO<e)A8b[r(O!][iP6T&4@Xh^m%P%M&sf[g>J.AqK@!/`W0q@Bq3GR"I_[))%T6GFchn031L$_2'`Q;/\/*3^]d?b]s4*>bG&hbJ`BD;hP4;0JerPQZn^?[35;X9'\o(SE`hH2uQM?[bj.Gn71W#+Q?5<ll*hsf4-"fAX+B@S`2/NRGf,M^Zq94.fqNDQj":D7qQ"6N<C3tbkFUO6#+^rbVf8#[D\Cq&ZDojT&arU=eZGoZQW\:+oc-KnDT7+&n.Mqq&b0GY.c=j4DulZ9F$p56(0^:@eZEOYjfR**s[]+0u=HiI.<gO#>;(bJa(mT]M<`H&$0WgY%)_Z,B_)Vnc>S]$Y$u#e)(OD"sDuiXq%Ii^)qe+)L`tcfQOORlCC:m&M<Z<\d<pmgtsjcBR#V<Zlf]5>?IRqRf-oYq\`!9<V_/shGML*KgN8:7!!!n$:(GB9NkhQO;GRlNRtq/h>sEec*0-[%ePJr6_?&f$R1qk/Q5qH$7p8h`Y9T%]5H4np?)9k__Fi^2^\((4\9;\[FV_:GHc"IpA:<+_mA2m]I"aA\H&5e9+&BgF.HK;*S$%Joa:#rD^[?XNZL7B+OupK9:0J!d!<FMRQp;,r_=<WJh4@IpU'98?D8#TX-MV8lHHd`)0Y)(4Eoo5]V(i+[MD%[G2Ec9?c9=>IS&?,_#d7D"tpg]l\F2q-$_a(\UlhN#nM^:]S;XSTqt^2OK_J+;#me!`X=m7!PQQ=mQdL2R*N,[\ofR_"`Y3'%o-*agt/*C7C%7S;c;I>B/9sG*e2(7n?-59I8^`clK(Nq;<dWDdbSe>WA/n<@ZKHkMKq9hll.D)S6p`AI]hRq7NP"5iRp)ak$D%h;r'B=U=*ON8/2^tr!diAK[SZW-#@dgoU",hCt%'3_Jdf3-2r8Sk<g9d]b([n(H9h/0A_8kZ*XJq`W+*6k-"SNUg-l0na`8[=%M4c1+JV+>gY=)gIk08oNrA??TV6hbCs-.YPl20fmS8fD$D"@=Xc,(bZpkm,_[R-\reM#Wnd5j0:W1nrs&]7.2i~>
 endstream
 endobj
-19 0 obj
+33 0 obj
 <<
-/F1 20 0 R
-/F2+0 21 0 R
-/F3+0 25 0 R
-/F4+0 29 0 R
+/F1 34 0 R
+/F2+0 35 0 R
+/F3+0 39 0 R
+/F4+0 43 0 R
 >>
 endobj
-20 0 obj
+34 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -294,27 +546,27 @@ endobj
 /Type /Font
 >>
 endobj
-21 0 obj
+35 0 obj
 <<
 /BaseFont /AAAAAA+ArialMT
 /FirstChar 0
-/FontDescriptor 22 0 R
+/FontDescriptor 36 0 R
 /LastChar 127
 /Name /F2+0
 /Subtype /TrueType
-/ToUnicode 24 0 R
+/ToUnicode 38 0 R
 /Type /Font
 /Widths [ 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 277.832 277.832 354.9805 556.1523 556.1523 889.1602 666.9922 190.918 333.0078 333.0078 389.1602 583.9844 277.832 333.0078 277.832 277.832 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 277.832 277.832 583.9844 583.9844 583.9844 556.1523 1015.137 666.9922 666.9922 722.168 722.168 666.9922 610.8398 777.832 722.168 277.832 500 666.9922 556.1523 833.0078 722.168 777.832 666.9922 777.832 722.168 666.9922 610.8398 722.168 666.9922 943.8477 666.9922 666.9922 610.8398 277.832 277.832 277.832 469.2383 556.1523 333.0078 556.1523 556.1523 500 556.1523 556.1523 277.832 556.1523 556.1523 222.168 222.168 500 222.168 833.0078 556.1523 556.1523 556.1523 556.1523 333.0078 500 277.832 556.1523 500 722.168 500 500 500 333.9844 259.7656 333.9844 583.9844 750 ]
 >>
 endobj
-22 0 obj
+36 0 obj
 <<
 /Ascent 728.0273
 /CapHeight 716.3086
 /Descent -210.4492
 /Flags 4
 /FontBBox [ -664.5508 -324.707 2000 1039.551 ]
-/FontFile2 23 0 R
+/FontFile2 37 0 R
 /FontName /AAAAAA+ArialMT
 /ItalicAngle 0
 /MissingWidth 750
@@ -322,7 +574,7 @@ endobj
 /Type /FontDescriptor
 >>
 endobj
-23 0 obj
+37 0 obj
 <<
 /Filter [ /FlateDecode ]
 /Length1 65796
@@ -456,7 +708,7 @@ ZœkÅV['¬Î∞.VM;†ï}Zo8≥VxÁ5ôö≠Ç&há≈∞‹>€ã†ô›Îèœ_ ËñL=ó⁄5mdmÑw∆{.ÜNX…~·—Nhá6hÖ5Ï˘x
 €}—Fy©;˜“⁄ £I¸ûÔøóZVk.[‹<S›æ?%;ü,"∞(.+¶Sü+fvKOJ)» ì• &êR` ì)eF4&QöµÀi÷±+«Çm9∂≥ßÇˇ**hn
 endstream
 endobj
-24 0 obj
+38 0 obj
 <<
 /Filter [ /FlateDecode ]
 /Length 669
@@ -465,27 +717,27 @@ stream
 xúm’Õj€@Ö·ΩÆBÀñ.ÏôÔ/cpÏºH[ö‹Ä#è]C,ŸY‰ÓÀÒ1…¥T Òäë‡Ÿù—|πXˆªs;˙9∫ßrn7ª~=î”·mËJ˚R∂ªæIπ]Ô∫ÛıÌÚÏˆ´c3ö/OÔßsŸ/˚Õ°ôL⁄—Ø≤›ùŒ√{˚evπæÕÜ›ÍıÒ˘k3˙1¨À∞Î∑ˇ9zz;_ÀæÙÁv‹LßÌ∫lö—¸qu¸æ⁄óvÙ˜˜üßœÔ«“ÊÀ{"Æ;¨ÀÈ∏Í ∞Í∑•ôå«”v”¶ÙÎŒRæ·?/õÓ˜j∏~;è«”f2NUÁ™•j≠⁄™ˆ™£Íõ™o´ûU}WıºÍE’˜U?|v™¸©Úß ü*™¸©Úß ü*™¸©Úß ü*™¸©Úß ü*¶?_ö˛ú–ÙÁå¶?ö˛¨h˙≥°Èœé¶?ö˛|É¶?ﬂ¢Èœ34˝˘Mû£Èœ4˝˘M~ò6°_‡˙~°_‡˙~°_‡˙~°_‡˙~°_‡˙~°_‡˙~°_‡˙~°_‡˙~•_·W˙~•_·W˙~•_·W˙~•_·W˙~•_·W˙~•_·W˙~•_·W˙~•_·W˙~£ﬂ‡7˙~£ﬂ‡7˙~£ﬂ‡7˙~£ﬂ‡7˙~£ﬂ‡7˙~£ﬂ‡7˙~£ﬂ‡7˙~£ﬂ‡7˙~ßﬂ·w˙~ßﬂ·w˙~ßﬂ·w˙~ßﬂ·w˙~ßﬂ·w˙~ßﬂ·w˙~ßﬂ·w˙~ßﬂ·w˙˛†?‡˙˛†?‡˙˛†?‡˙˛†?‡˙˛†?‡˙˛†?‡˙˛†?‡˙˛†?‡˙Øq]lÊÌcÄ∫∑a(˝˘≤Åó·¡‰Ï˙Ú1ì«√·˛Õö¡
 endstream
 endobj
-25 0 obj
+39 0 obj
 <<
 /BaseFont /AAAAAA+Arial-BoldMT
 /FirstChar 0
-/FontDescriptor 26 0 R
+/FontDescriptor 40 0 R
 /LastChar 127
 /Name /F3+0
 /Subtype /TrueType
-/ToUnicode 28 0 R
+/ToUnicode 42 0 R
 /Type /Font
 /Widths [ 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 277.832 333.0078 474.1211 556.1523 556.1523 889.1602 722.168 237.793 333.0078 333.0078 389.1602 583.9844 277.832 333.0078 277.832 277.832 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 333.0078 333.0078 583.9844 583.9844 583.9844 610.8398 975.0977 722.168 722.168 722.168 722.168 666.9922 610.8398 777.832 722.168 277.832 556.1523 722.168 610.8398 833.0078 722.168 777.832 666.9922 777.832 722.168 666.9922 610.8398 722.168 666.9922 943.8477 666.9922 666.9922 610.8398 333.0078 277.832 333.0078 583.9844 556.1523 333.0078 556.1523 610.8398 556.1523 610.8398 556.1523 333.0078 610.8398 610.8398 277.832 277.832 556.1523 277.832 889.1602 610.8398 610.8398 610.8398 610.8398 389.1602 556.1523 333.0078 610.8398 556.1523 777.832 556.1523 556.1523 500 389.1602 279.7852 389.1602 583.9844 750 ]
 >>
 endobj
-26 0 obj
+40 0 obj
 <<
 /Ascent 728.0273
 /CapHeight 715.8203
 /Descent -210.4492
 /Flags 262148
 /FontBBox [ -627.9297 -376.4648 2000 1055.664 ]
-/FontFile2 27 0 R
+/FontFile2 41 0 R
 /FontName /AAAAAA+Arial-BoldMT
 /ItalicAngle 0
 /MissingWidth 750
@@ -493,7 +745,7 @@ endobj
 /Type /FontDescriptor
 >>
 endobj
-27 0 obj
+41 0 obj
 <<
 /Filter [ /FlateDecode ]
 /Length1 48644
@@ -625,7 +877,7 @@ H>§àt√f©Ú‰ír„¬!Ar‚B∆÷B2û®°î°ßÅπ‹åí˛Y“Õ… \æ*º'\˛YHPﬁ<â?ÀOê≠í^xπ
 ›Èú«—=Ò26}¶{frÚq˛õ)´í›¬bÊ∆ΩŸxëOµ7ìπ˘≤+ŸJΩôGÚèî©û ü*ù™∆+˜Œ<ÂÕ¨û¬Æ4^ˆ14Eàò?Î˘)s≥Ù[Òeô¨‡)¸˛î]¶5œéÖü|…ñﬂø@ÿ®íkîeèﬁå®≤T…$ìÉ˝©d2¿¸¢±	ñHŒD~õ,¸bò“ ˛“Z
 endstream
 endobj
-28 0 obj
+42 0 obj
 <<
 /Filter [ /FlateDecode ]
 /Length 675
@@ -634,27 +886,27 @@ stream
 xúu’Õj€@Ö·ΩÆBÀñR¨ôÔ/cpÏºH[ö‹Äcè]C,ŸY‰ÓÀÒ1ÈPZÅƒ+§ÅgwF≥≈|—ÔŒÌË«pX=ïsªŸıÎ°úo√™¥/eªÎõî€ınuææ]û´˝Úÿåfã˘”˚È\ˆã~sh∆„vÙ≥lwßÛﬁ~ö^Æ/”a∑|˝zwx]?>nFﬂáuv˝ˆﬂüﬁé«◊≤/˝πÌö…§]óM3ö=.èﬂñ˚“é˛qËœ/œÔ«“ÊÀ{¢uuXó”qπ*√≤ﬂñf‹uìvì¶ÙÎøæ•|√3/õ’ØÂp˝∑Î∫n“åªTuÆZ™÷™≠jØ:™æ©˙∂Íi’wUœ™ûW}_ı√üNï?U˛T˘SÂOï?U˛T˘SÂOï?U˛T˘SÂOï?U˛T˘SÂœÙÁK”üö˛ú—ÙgA”üM64˝Ÿ—ÙÁ@”üo–ÙÁ[4˝yä¶?ﬂ°Èœ34˝yé¶?ﬂ£Èœìf,Ù¸Bø¿/Ù¸Bø¿/Ù¸Bø¿/Ù¸Bø¿/Ù¸Bø¿/Ù¸Bø¿/Ù¸Bø¿/Ù¸Bø¿ØÙ+¸Jø¬ØÙ+¸Jø¬ØÙ+¸Jø¬ØÙ+¸Jø¬ØÙ+¸Jø¬ØÙ+¸Jø¬ØÙ+¸Jø¬ØÙ+¸Jø¬oÙ¸Fø¡oÙ¸Fø¡oÙ¸Fø¡oÙ¸Fø¡oÙ¸Fø¡oÙ¸Fø¡oÙ¸Fø¡oÙ¸Fø¡ÔÙ;¸Nø√ÔÙ;¸Nø√ÔÙ;¸Nø√ÔÙ;¸Nø√ÔÙ;¸Nø√ÔÙ;¸Nø√ÔÙ;¸Nø√ÔÙ;¸Nø√Ù¸A¿Ù¸A¿Ù¸A¿Ù¸A¿Ù¸A¿Ù¸A¿Ù¸A¿Ù¸Aˇu!ÆKÄ≠¿⁄}¨–ÍmJæL‚ex09ªæ|¨ÊÒpƒ)‹ø üÀ
 endstream
 endobj
-29 0 obj
+43 0 obj
 <<
 /BaseFont /AAAAAA+Arial-ItalicMT
 /FirstChar 0
-/FontDescriptor 30 0 R
+/FontDescriptor 44 0 R
 /LastChar 127
 /Name /F4+0
 /Subtype /TrueType
-/ToUnicode 32 0 R
+/ToUnicode 46 0 R
 /Type /Font
 /Widths [ 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 750 277.832 277.832 354.9805 556.1523 556.1523 889.1602 666.9922 190.918 333.0078 333.0078 389.1602 583.9844 277.832 333.0078 277.832 277.832 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 556.1523 277.832 277.832 583.9844 583.9844 583.9844 556.1523 1015.137 666.9922 666.9922 722.168 722.168 666.9922 610.8398 777.832 722.168 277.832 500 666.9922 556.1523 833.0078 722.168 777.832 666.9922 777.832 722.168 666.9922 610.8398 722.168 666.9922 943.8477 666.9922 666.9922 610.8398 277.832 277.832 277.832 469.2383 556.1523 333.0078 556.1523 556.1523 500 556.1523 556.1523 277.832 556.1523 556.1523 222.168 222.168 500 222.168 833.0078 556.1523 556.1523 556.1523 556.1523 333.0078 500 277.832 556.1523 500 722.168 500 500 500 333.9844 259.7656 333.9844 583.9844 750 ]
 >>
 endobj
-30 0 obj
+44 0 obj
 <<
 /Ascent 728.0273
 /CapHeight 715.8203
 /Descent -207.5195
 /Flags 68
 /FontBBox [ -517.0898 -324.707 1358.887 997.5586 ]
-/FontFile2 31 0 R
+/FontFile2 45 0 R
 /FontName /AAAAAA+Arial-ItalicMT
 /ItalicAngle -12
 /MissingWidth 750
@@ -662,7 +914,7 @@ endobj
 /Type /FontDescriptor
 >>
 endobj
-31 0 obj
+45 0 obj
 <<
 /Filter [ /FlateDecode ]
 /Length1 43500
@@ -763,7 +1015,7 @@ GsooÎ4yú·AyÒû√Woœ)Õœ†Ò†AÛ3Ü«	Øà·ïÒ≤)1º¢l∫ /ü|Ò ’€s ˆ:‰3º|€Îix«Oπõè%Û:
 ”jeƒ¶OÙ<ÔsüHÍ âﬁÚxyyy<ûHÁ`√ H,#Ø˛7Oä•¡
 endstream
 endobj
-32 0 obj
+46 0 obj
 <<
 /Filter [ /FlateDecode ]
 /Length 676
@@ -774,7 +1026,7 @@ xúu’ﬂjA≈Ò˚}äΩl)Eg~ˇ!—ºH[öºÄY«t!Æ≤öãº}9Iá“
 MæF”üo–ÙÁ[4˝yÅ¶?/—ÙÁ;4˝˘~ﬁÃÑ~Å_Ë¯Ö~Å_Ë¯Ö~Å_Ë¯Ö~Å_Ë¯Ö~Å_Ë¯Ö~Å_Ë¯Ö~Å_Ë¯Ö~Å_Ë¯ï~Ö_ÈW¯ï~Ö_ÈW¯ï~Ö_ÈW¯ï~Ö_ÈW¯ï~Ö_ÈW¯ï~Ö_ÈW¯ï~Ö_ÈW¯ï~Ö_ÈW¯ç~ÉﬂË7¯ç~ÉﬂË7¯ç~ÉﬂË7¯ç~ÉﬂË7¯ç~ÉﬂË7¯ç~ÉﬂË7¯ç~ÉﬂË7¯ç~ÉﬂË7¯ù~áﬂÈw¯ù~áﬂÈw¯ù~áﬂÈw¯ù~áﬂÈw¯ù~áﬂÈw¯ù~áﬂÈw¯ù~áﬂÈw¯ù~áﬂÈw¯É˛Ä?Ë¯É˛Ä?Ë¯É˛Ä?Ë¯É˛Ä?Ë¯É˛Ä?Ë¯É˛Ä?Ë¯É˛Ä?Ë¯É˛Ä?Ëø,ƒe	∞ÿºèÍﬁ∆±ßÛ0ûáì”Âc;˚n·˘3n¢J
 endstream
 endobj
-33 0 obj
+47 0 obj
 <<
 /Author (Heer Sagaria)
 /CreationDate (D\07220261211123747\05305\04700\047)
@@ -787,30 +1039,370 @@ endobj
 /Trapped /False
 >>
 endobj
-34 0 obj
+48 0 obj
 <<
-/Type /XObject
-/Subtype /Form
-/FormType 1
-/BBox [ 0.0 0.0 62.5078 9.6 ]
-/Resources <<
->>
-/Length 58
+/Length 9345
 >>
 stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 q
-0.1451 0.3882 0.9216 RG
-0.7 w
-0.5 1.0 m 62.008 1.0 l S
+1 0 0 1 46 747.8898 cm
+q
+BT 1 0 0 1 0 34 Tm 161.6144 0 Td 29 TL .090196 .137255 .203922 rg /F2+0 24 Tf 29 TL (HEER SAGARIA) Tj  T* -28.28676 0 Td .145098 .388235 .921569 rg /F3+0 8.8 Tf 29 TL (DATA ANALYTICS & MACHINE LEARNING ENTHUSIAST) Tj T* -133.3276 0 Td ET
 Q
+Q
+q
+1 0 0 1 46 733.8898 cm
+q
+BT 1 0 0 1 0 3 Tm 125.5343 0 Td 11 TL .066667 .066667 .066667 rg /F2+0 8 Tf 11 TL (Ankleshwar, Gujarat | ) Tj .145098 .388235 .921569 rg (+91 95100 29583) Tj .066667 .066667 .066667 rg ( | ) Tj .145098 .388235 .921569 rg (heersagaria9725@gmail.com) Tj T* -125.5343 0 Td ET
+Q
+Q
+q
+1 0 0 1 46 720.8898 cm
+q
+BT 1 0 0 1 0 2.4 Tm 168.0192 0 Td 10 TL .145098 .388235 .921569 rg /F2+0 7.6 Tf 10 TL (PORTFOLIO) Tj .066667 .066667 .066667 rg ( | ) Tj .145098 .388235 .921569 rg (LINKEDIN) Tj .066667 .066667 .066667 rg ( | ) Tj .145098 .388235 .921569 rg (GITHUB) Tj .066667 .066667 .066667 rg ( | ) Tj .145098 .388235 .921569 rg (LEETCODE) Tj T* -168.0192 0 Td ET
+Q
+Q
+q
+1 0 0 1 46 714.0898 cm
+q
+.8 w
+1 J
+.862745 .905882 .972549 RG
+n 0 0 m 503.2756 0 l S
+Q
+Q
+q
+1 0 0 1 46 696.0898 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 1.9 Tm /F3+0 9.1 Tf 11 TL (SUMMARY) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 669.6898 cm
+q
+BT 1 0 0 1 0 13.7 Tm 11.2 TL .066667 .066667 .066667 rg /F2+0 8.7 Tf 11.2 TL (Final-year B.Tech Computer Science & Engineering student at Parul University, building practical skills in Python, SQL, data) Tj T* (analytics, and machine learning through academic and project work. Seeking an entry-level opportunity to learn and contribute.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 651.6898 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 1.9 Tm /F3+0 9.1 Tf 11 TL (EDUCATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 614.0898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+BT 1 0 0 1 0 24.9 Tm 11.2 TL .066667 .066667 .066667 rg /F3+0 8.7 Tf 11.2 TL (B.Tech, Computer Science & Engineering) Tj  T* /F2+0 8.7 Tf 11.2 TL (Parul University - Vadodara, Gujarat) Tj  T* /F3+0 8.7 Tf 11.2 TL (CGPA:) Tj /F2+0 8.7 Tf 11.2 TL ( 7.78 / 10) Tj T* ET
+Q
+Q
+q
+1 0 0 1 420 11.2 cm
+q
+BT 1 0 0 1 0 13.7 Tm 48.56035 0 Td 11.2 TL .066667 .066667 .066667 rg /F3+0 8.7 Tf 11.2 TL (2023 - 2027) Tj  T* 10.16558 0 Td .32549 .380392 .45098 rg /F2+0 8.7 Tf 11.2 TL (Expected) Tj T* -58.72593 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 46 596.0898 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 1.9 Tm /F3+0 9.1 Tf 11 TL (TECHNICAL SKILLS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 581.6898 cm
+q
+BT 1 0 0 1 0 2.2 Tm 10.4 TL .066667 .066667 .066667 rg /F3+0 8.2 Tf 10.4 TL (Programming:) Tj /F2+0 8.2 Tf 10.4 TL ( Python, SQL, C, Java \(Basic\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 569.7898 cm
+q
+BT 1 0 0 1 0 2.2 Tm 10.4 TL .066667 .066667 .066667 rg /F3+0 8.2 Tf 10.4 TL (Data Analytics:) Tj /F2+0 8.2 Tf 10.4 TL ( Data cleaning, preprocessing, exploratory data analysis \(EDA\), statistical analysis, feature engineering) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 557.8898 cm
+q
+BT 1 0 0 1 0 2.2 Tm 10.4 TL .066667 .066667 .066667 rg /F3+0 8.2 Tf 10.4 TL (Python Libraries:) Tj /F2+0 8.2 Tf 10.4 TL ( Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 545.9898 cm
+q
+BT 1 0 0 1 0 2.2 Tm 10.4 TL .066667 .066667 .066667 rg /F3+0 8.2 Tf 10.4 TL (Machine Learning:) Tj /F2+0 8.2 Tf 10.4 TL ( Regression, classification, model training and evaluation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 534.0898 cm
+q
+BT 1 0 0 1 0 2.2 Tm 10.4 TL .066667 .066667 .066667 rg /F3+0 8.2 Tf 10.4 TL (Visualization:) Tj /F2+0 8.2 Tf 10.4 TL ( Excel \(Intermediate: formulas, sorting, filtering, PivotTables\), Power BI \(Beginner\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 522.1898 cm
+q
+BT 1 0 0 1 0 2.2 Tm 10.4 TL .066667 .066667 .066667 rg /F3+0 8.2 Tf 10.4 TL (Databases & Tools:) Tj /F2+0 8.2 Tf 10.4 TL ( MySQL, MongoDB, Jupyter Notebook, Google Colab, VS Code, Git, GitHub) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 510.2898 cm
+q
+BT 1 0 0 1 0 2.2 Tm 10.4 TL .066667 .066667 .066667 rg /F3+0 8.2 Tf 10.4 TL (Frameworks & Computer Vision:) Tj /F2+0 8.2 Tf 10.4 TL ( Flask, OpenCV, MediaPipe) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 492.2898 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 1.9 Tm /F3+0 9.1 Tf 11 TL (PROJECTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 477.2898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 2.1 Tm /F3+0 8.9 Tf 11 TL (01 RetailPulse - Business Sales Intelligence Dashboard) Tj T* ET
+Q
+Q
+q
+1 0 0 1 395 0 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 2.5 Tm 30.93457 0 Td /F3+0 7 Tf 9.5 TL (BUSINESS INTELLIGENCE) Tj T* -30.93457 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 46 467.8898 cm
+q
+.32549 .380392 .45098 rg
+BT 1 0 0 1 0 1.9 Tm /F4+0 7.5 Tf 9.4 TL (Python, Pandas, NumPy, MySQL, Power BI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 456.4898 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 9 2.3 Tm -7 0 Td /F2+0 8.1 Tf 10.4 TL (- Cleaned and explored Superstore sales data; used SQL queries to examine sales and profit by product and region.) Tj T* 7 0 Td ET
+Q
+Q
+q
+1 0 0 1 46 445.0898 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 9 2.3 Tm -7 0 Td /F2+0 8.1 Tf 10.4 TL (- Built an interactive Power BI dashboard with sales, profit, order, and customer KPIs, category and regional charts, and filters.) Tj T* 7 0 Td ET
+Q
+Q
+q
+1 0 0 1 46 433.0898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 2.1 Tm /F3+0 8.9 Tf 11 TL (02 ChurnGuard - Customer Churn Prediction System) Tj T* ET
+Q
+Q
+q
+1 0 0 1 395 0 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 2.5 Tm 61.2793 0 Td /F3+0 7 Tf 9.5 TL (CLASSIFICATION) Tj T* -61.2793 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 46 423.6898 cm
+q
+.32549 .380392 .45098 rg
+BT 1 0 0 1 0 1.9 Tm /F4+0 7.5 Tf 9.4 TL (Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 401.8898 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 9 12.7 Tm -7 0 Td /F2+0 8.1 Tf 10.4 TL (- Preprocessed telecom features and compared Logistic Regression with Random Forest using classification metrics, confusion matrices,) Tj T* 7 0 Td (and ROC-AUC.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 380.0898 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 9 12.7 Tm -7 0 Td /F2+0 8.1 Tf 10.4 TL (- Random Forest led in accuracy and precision; Logistic Regression led in recall, F1-score, and ROC-AUC and was selected for the) Tj T* 7 0 Td (retention objective.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 368.0898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 2.1 Tm /F3+0 8.9 Tf 11 TL (03 House Price Prediction System) Tj T* ET
+Q
+Q
+q
+1 0 0 1 395 0 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 2.5 Tm 73.32422 0 Td /F3+0 7 Tf 9.5 TL (REGRESSION) Tj T* -73.32422 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 46 358.6898 cm
+q
+.32549 .380392 .45098 rg
+BT 1 0 0 1 0 1.9 Tm /F4+0 7.5 Tf 9.4 TL (Python, Pandas, NumPy, Matplotlib, Scikit-learn) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 347.2898 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 9 2.3 Tm -7 0 Td /F2+0 8.1 Tf 10.4 TL (- Cleaned and explored historical housing data, engineered features, and investigated feature relationships.) Tj T* 7 0 Td ET
+Q
+Q
+q
+1 0 0 1 46 335.8898 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 9 2.3 Tm -7 0 Td /F2+0 8.1 Tf 10.4 TL (- Built and evaluated a Scikit-learn Linear Regression workflow to estimate property prices; no unverified performance score is claimed.) Tj T* 7 0 Td ET
+Q
+Q
+q
+1 0 0 1 46 323.8898 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 2.1 Tm /F3+0 8.9 Tf 11 TL (04 StyleAI - AI-Powered Fashion Recommendation System) Tj T* ET
+Q
+Q
+q
+1 0 0 1 395 0 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 2.5 Tm 66.71729 0 Td /F3+0 7 Tf 9.5 TL ([IN PROGRESS]) Tj T* -66.71729 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 46 314.4898 cm
+q
+.32549 .380392 .45098 rg
+BT 1 0 0 1 0 1.9 Tm /F4+0 7.5 Tf 9.4 TL (Python, Flask, OpenCV, MediaPipe, Scikit-learn) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 292.6898 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 9 12.7 Tm -7 0 Td /F2+0 8.1 Tf 10.4 TL (- Developing a Flask prototype with profile-based styling suggestions and optional image-based skin-tone and approximate face-shape) Tj T* 7 0 Td (analysis.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 281.2898 cm
+q
+.066667 .066667 .066667 rg
+BT 1 0 0 1 9 2.3 Tm -7 0 Td /F2+0 8.1 Tf 10.4 TL (- Recommendation models use generated labels and have not been validated against real-user outcomes.) Tj T* 7 0 Td ET
+Q
+Q
+q
+1 0 0 1 46 263.2898 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 1.9 Tm /F3+0 9.1 Tf 11 TL (CERTIFICATIONS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 248.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F2+0 8.1 Tf 10.4 TL (HackerRank - Python \(Basic\) | July 2026) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 236.9898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F2+0 8.1 Tf 10.4 TL (HackerRank - SQL \(Basic\) | November 2026) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 225.0898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F2+0 8.1 Tf 10.4 TL (HackerRank - SQL \(Intermediate\) | November 2026) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 213.1898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.3 Tm /F2+0 8.1 Tf 10.4 TL (IBM SkillsBuild - Getting Started with Artificial Intelligence | 2025) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 195.1898 cm
+q
+.145098 .388235 .921569 rg
+BT 1 0 0 1 0 1.9 Tm /F3+0 9.1 Tf 11 TL (ADDITIONAL INFORMATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46 180.7898 cm
+q
+BT 1 0 0 1 0 2.3 Tm 10.4 TL .066667 .066667 .066667 rg /F3+0 8.1 Tf 10.4 TL (Languages:) Tj /F2+0 8.1 Tf 10.4 TL ( English, Hindi, Gujarati | ) Tj /F3+0 8.1 Tf 10.4 TL (Strengths:) Tj /F2+0 8.1 Tf 10.4 TL ( Quick learner, adaptability, teamwork, communication) Tj T* ET
+Q
+Q
+ 
+
 endstream
 endobj
-35 0 obj
+49 0 obj
 <<
 /Type /XObject
 /Subtype /Form
 /FormType 1
-/BBox [ 0.0 0.0 104.6211 9.6 ]
+/BBox [ 0.0 0.0 233.959619 11 ]
 /Resources <<
 >>
 /Length 59
@@ -819,155 +1411,11 @@ stream
 q
 0.1451 0.3882 0.9216 RG
 0.7 w
-0.5 1.0 m 104.121 1.0 l S
+0.5 1.0 m 233.460 1.0 l S
 Q
 endstream
 endobj
-36 0 obj
-<<
-/Type /XObject
-/Subtype /Form
-/FormType 1
-/BBox [ 0.0 0.0 43.9153 9.12 ]
-/Resources <<
->>
-/Length 58
->>
-stream
-q
-0.1451 0.3882 0.9216 RG
-0.7 w
-0.5 1.0 m 43.415 1.0 l S
-Q
-endstream
-endobj
-37 0 obj
-<<
-/Type /XObject
-/Subtype /Form
-/FormType 1
-/BBox [ 0.0 0.0 35.0536 9.12 ]
-/Resources <<
->>
-/Length 58
->>
-stream
-q
-0.1451 0.3882 0.9216 RG
-0.7 w
-0.5 1.0 m 34.554 1.0 l S
-Q
-endstream
-endobj
-38 0 obj
-<<
-/Type /XObject
-/Subtype /Form
-/FormType 1
-/BBox [ 0.0 0.0 28.7115 9.12 ]
-/Resources <<
->>
-/Length 58
->>
-stream
-q
-0.1451 0.3882 0.9216 RG
-0.7 w
-0.5 1.0 m 28.212 1.0 l S
-Q
-endstream
-endobj
-39 0 obj
-<<
-/Type /XObject
-/Subtype /Form
-/FormType 1
-/BBox [ 0.0 0.0 40.965 9.12 ]
-/Resources <<
->>
-/Length 58
->>
-stream
-q
-0.1451 0.3882 0.9216 RG
-0.7 w
-0.5 1.0 m 40.465 1.0 l S
-Q
-endstream
-endobj
-40 0 obj
-<<
-/Type /XObject
-/Subtype /Form
-/FormType 1
-/BBox [ 0.0 0.0 298.2326 11 ]
-/Resources <<
->>
-/Length 59
->>
-stream
-q
-0.1451 0.3882 0.9216 RG
-0.7 w
-0.5 1.0 m 297.733 1.0 l S
-Q
-endstream
-endobj
-41 0 obj
-<<
-/Type /XObject
-/Subtype /Form
-/FormType 1
-/BBox [ 0.0 0.0 223.0302 11 ]
-/Resources <<
->>
-/Length 59
->>
-stream
-q
-0.1451 0.3882 0.9216 RG
-0.7 w
-0.5 1.0 m 222.530 1.0 l S
-Q
-endstream
-endobj
-42 0 obj
-<<
-/Type /XObject
-/Subtype /Form
-/FormType 1
-/BBox [ 0.0 0.0 143.9427 11 ]
-/Resources <<
->>
-/Length 59
->>
-stream
-q
-0.1451 0.3882 0.9216 RG
-0.7 w
-0.5 1.0 m 143.443 1.0 l S
-Q
-endstream
-endobj
-43 0 obj
-<<
-/Type /XObject
-/Subtype /Form
-/FormType 1
-/BBox [ 0.0 0.0 247.2835 11 ]
-/Resources <<
->>
-/Length 59
->>
-stream
-q
-0.1451 0.3882 0.9216 RG
-0.7 w
-0.5 1.0 m 246.784 1.0 l S
-Q
-endstream
-endobj
-44 0 obj
+50 0 obj
 <<
 /Type /XObject
 /Subtype /Form
@@ -975,17 +1423,17 @@ endobj
 /BBox [ 0.0 0.0 145.713 10.4 ]
 /Resources <<
 >>
-/Length 59
+/Length 44
 >>
 stream
 q
-0.1451 0.3882 0.9216 RG
+0 0 0 RG
 0.7 w
 0.5 1.0 m 145.213 1.0 l S
 Q
 endstream
 endobj
-45 0 obj
+51 0 obj
 <<
 /Type /XObject
 /Subtype /Form
@@ -993,17 +1441,17 @@ endobj
 /BBox [ 0.0 0.0 159.6625 10.4 ]
 /Resources <<
 >>
-/Length 59
+/Length 44
 >>
 stream
 q
-0.1451 0.3882 0.9216 RG
+0 0 0 RG
 0.7 w
 0.5 1.0 m 159.162 1.0 l S
 Q
 endstream
 endobj
-46 0 obj
+52 0 obj
 <<
 /Type /XObject
 /Subtype /Form
@@ -1011,17 +1459,17 @@ endobj
 /BBox [ 0.0 0.0 184.8801 10.4 ]
 /Resources <<
 >>
-/Length 59
+/Length 44
 >>
 stream
 q
-0.1451 0.3882 0.9216 RG
+0 0 0 RG
 0.7 w
 0.5 1.0 m 184.380 1.0 l S
 Q
 endstream
 endobj
-47 0 obj
+53 0 obj
 <<
 /Type /XObject
 /Subtype /Form
@@ -1029,73 +1477,79 @@ endobj
 /BBox [ 0.0 0.0 230.3556 10.4 ]
 /Resources <<
 >>
-/Length 59
+/Length 44
 >>
 stream
 q
-0.1451 0.3882 0.9216 RG
+0 0 0 RG
 0.7 w
 0.5 1.0 m 229.856 1.0 l S
 Q
 endstream
 endobj
 xref
-0 48
+0 54
 0000000000 65535 f 
 0000000015 00000 n 
 0000000083 00000 n 
 0000000142 00000 n 
-0000000447 00000 n 
-0000000647 00000 n 
-0000000866 00000 n 
-0000001126 00000 n 
-0000001385 00000 n 
-0000001609 00000 n 
-0000001834 00000 n 
-0000002069 00000 n 
-0000002303 00000 n 
-0000002555 00000 n 
-0000002786 00000 n 
-0000003088 00000 n 
-0000003388 00000 n 
-0000003695 00000 n 
-0000003992 00000 n 
-0000007230 00000 n 
-0000007302 00000 n 
-0000007410 00000 n 
-0000008501 00000 n 
-0000008744 00000 n 
-0000047194 00000 n 
-0000047940 00000 n 
-0000049074 00000 n 
-0000049329 00000 n 
-0000079708 00000 n 
-0000080460 00000 n 
-0000081558 00000 n 
-0000081815 00000 n 
-0000108158 00000 n 
-0000108911 00000 n 
-0000109283 00000 n 
-0000109481 00000 n 
-0000109681 00000 n 
-0000109880 00000 n 
-0000110079 00000 n 
-0000110278 00000 n 
-0000110476 00000 n 
-0000110675 00000 n 
-0000110874 00000 n 
-0000111073 00000 n 
-0000111272 00000 n 
-0000111472 00000 n 
-0000111673 00000 n 
-0000111874 00000 n 
+0000000450 00000 n 
+0000000649 00000 n 
+0000000846 00000 n 
+0000001064 00000 n 
+0000001263 00000 n 
+0000001522 00000 n 
+0000001720 00000 n 
+0000001980 00000 n 
+0000002179 00000 n 
+0000002404 00000 n 
+0000002603 00000 n 
+0000002829 00000 n 
+0000003027 00000 n 
+0000003264 00000 n 
+0000003463 00000 n 
+0000003697 00000 n 
+0000003896 00000 n 
+0000004148 00000 n 
+0000004347 00000 n 
+0000004578 00000 n 
+0000004777 00000 n 
+0000005079 00000 n 
+0000005279 00000 n 
+0000005579 00000 n 
+0000005780 00000 n 
+0000006087 00000 n 
+0000006288 00000 n 
+0000006585 00000 n 
+0000006786 00000 n 
+0000010024 00000 n 
+0000010096 00000 n 
+0000010204 00000 n 
+0000011295 00000 n 
+0000011538 00000 n 
+0000049988 00000 n 
+0000050734 00000 n 
+0000051868 00000 n 
+0000052123 00000 n 
+0000082502 00000 n 
+0000083254 00000 n 
+0000084352 00000 n 
+0000084609 00000 n 
+0000110952 00000 n 
+0000111705 00000 n 
+0000112077 00000 n 
+0000121475 00000 n 
+0000121676 00000 n 
+0000121861 00000 n 
+0000122047 00000 n 
+0000122233 00000 n 
 trailer
 <<
-/Size 48
+/Size 54
 /Root 1 0 R
-/Info 33 0 R
+/Info 47 0 R
 /ID [ (\001M\006\300\012\345\340y\002Ni\074\033\213\227h) (\001M\006\300\012\345\340y\002Ni\074\033\213\227h) ]
 >>
 startxref
-112075
+122419
 %%EOF

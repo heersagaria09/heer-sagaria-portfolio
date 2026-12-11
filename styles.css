@@ -986,6 +986,10 @@ summary:focus-visible {
   letter-spacing: .13em;
 }
 
+.certificate-org {
+  color: var(--ink);
+}
+
 .education-card h3 {
   margin: 11px 0 4px;
   font-size: 15px;
@@ -1040,12 +1044,13 @@ summary:focus-visible {
 }
 
 .certificate-list strong {
+  color: var(--ink);
   font-size: 12px;
 }
 
 .certificate-list a {
   flex-shrink: 0;
-  color: var(--accent-deep);
+  color: var(--ink);
   font-size: 10px;
   font-weight: 700;
   text-decoration: none;
