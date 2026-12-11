@@ -3082,6 +3082,81 @@ body.motion-ready .skill-card[data-reveal].is-visible:hover {
   max-width: calc(100% - 40px);
 }
 
+.education-path {
+  display: grid;
+  margin: 18px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.education-path li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 32px minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+  padding-bottom: 16px;
+}
+
+.education-path li:not(:last-child)::after {
+  position: absolute;
+  top: 32px;
+  bottom: 0;
+  left: 15px;
+  width: 2px;
+  background: linear-gradient(#93c5fd, #dbeafe);
+  content: "";
+}
+
+.education-path-marker {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  width: 32px;
+  height: 32px;
+  place-items: center;
+  border: 1px solid #bfdbfe;
+  border-radius: 50%;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+.education-path-step {
+  display: grid;
+  gap: 4px;
+  padding: 2px 0;
+}
+
+.education-path-stage {
+  color: var(--muted);
+  font-size: 8px;
+  font-weight: 750;
+  letter-spacing: .1em;
+}
+
+.education-path-step > strong {
+  color: var(--ink);
+  font-size: 13px;
+}
+
+.education-path-step h3 {
+  margin: 2px 0 0;
+  font-size: 15px;
+}
+
+.education-path-step p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.education-path-step .cgpa {
+  justify-self: start;
+  margin-top: 4px;
+}
+
 .certification-panel {
   padding: clamp(18px, 3vw, 28px);
   border: 1px solid rgb(37 99 235 / 10%);
